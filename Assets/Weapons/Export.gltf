@@ -1,0 +1,3248 @@
+{
+  "accessors": [
+    {
+      "name": "INDEX",
+      "bufferView": 0,
+      "componentType": 5125,
+      "type": "SCALAR",
+      "count": 1296
+    },
+    {
+      "name": "POSITION",
+      "bufferView": 1,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 294
+    },
+    {
+      "name": "NORMAL",
+      "bufferView": 2,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 294
+    },
+    {
+      "name": "TEXCOORD_0",
+      "bufferView": 3,
+      "componentType": 5126,
+      "type": "VEC2",
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 4,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 5,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "INDEX",
+      "bufferView": 6,
+      "componentType": 5125,
+      "type": "SCALAR",
+      "count": 36
+    },
+    {
+      "name": "POSITION",
+      "bufferView": 7,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 24
+    },
+    {
+      "name": "NORMAL",
+      "bufferView": 8,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 24
+    },
+    {
+      "name": "TEXCOORD_0",
+      "bufferView": 9,
+      "componentType": 5126,
+      "type": "VEC2",
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 10,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 11,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 12,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 13,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 14,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 15,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 16,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "INDEX",
+      "bufferView": 17,
+      "componentType": 5125,
+      "type": "SCALAR",
+      "count": 1722
+    },
+    {
+      "name": "POSITION",
+      "bufferView": 18,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 365
+    },
+    {
+      "name": "NORMAL",
+      "bufferView": 19,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 365
+    },
+    {
+      "name": "TEXCOORD_0",
+      "bufferView": 20,
+      "componentType": 5126,
+      "type": "VEC2",
+      "count": 365
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 21,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 365
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 22,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 23,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 24,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 25,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 26,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 27,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "INDEX",
+      "bufferView": 28,
+      "componentType": 5125,
+      "type": "SCALAR",
+      "count": 276
+    },
+    {
+      "name": "POSITION",
+      "bufferView": 29,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 104
+    },
+    {
+      "name": "NORMAL",
+      "bufferView": 30,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 104
+    },
+    {
+      "name": "TEXCOORD_0",
+      "bufferView": 31,
+      "componentType": 5126,
+      "type": "VEC2",
+      "count": 104
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 32,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 104
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 33,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 34,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 35,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 36,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 37,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 38,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 39,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 40,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 41,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 42,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 43,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 44,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 45,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 46,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 47,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 48,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 49,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 50,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 24
+    },
+    {
+      "name": "COLOR_0",
+      "bufferView": 51,
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "count": 294
+    }
+  ],
+  "asset": {
+    "generator": "Roblox Export",
+    "version": "2.0",
+    "min_version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "name": "INDEX",
+      "buffer": 0,
+      "byteLength": 5184
+    },
+    {
+      "name": "POSITION",
+      "buffer": 1,
+      "byteLength": 3528
+    },
+    {
+      "name": "NORMAL",
+      "buffer": 2,
+      "byteLength": 3528
+    },
+    {
+      "name": "TEXCOORD_0",
+      "buffer": 3,
+      "byteLength": 2352
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 4,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 5,
+      "byteLength": 1176
+    },
+    {
+      "name": "INDEX",
+      "buffer": 6,
+      "byteLength": 144
+    },
+    {
+      "name": "POSITION",
+      "buffer": 7,
+      "byteLength": 288
+    },
+    {
+      "name": "NORMAL",
+      "buffer": 8,
+      "byteLength": 288
+    },
+    {
+      "name": "TEXCOORD_0",
+      "buffer": 9,
+      "byteLength": 192
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 10,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 11,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 12,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 13,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 14,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 15,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 16,
+      "byteLength": 1176
+    },
+    {
+      "name": "INDEX",
+      "buffer": 17,
+      "byteLength": 6888
+    },
+    {
+      "name": "POSITION",
+      "buffer": 18,
+      "byteLength": 4380
+    },
+    {
+      "name": "NORMAL",
+      "buffer": 19,
+      "byteLength": 4380
+    },
+    {
+      "name": "TEXCOORD_0",
+      "buffer": 20,
+      "byteLength": 2920
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 21,
+      "byteLength": 1460
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 22,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 23,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 24,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 25,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 26,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 27,
+      "byteLength": 96
+    },
+    {
+      "name": "INDEX",
+      "buffer": 28,
+      "byteLength": 1104
+    },
+    {
+      "name": "POSITION",
+      "buffer": 29,
+      "byteLength": 1248
+    },
+    {
+      "name": "NORMAL",
+      "buffer": 30,
+      "byteLength": 1248
+    },
+    {
+      "name": "TEXCOORD_0",
+      "buffer": 31,
+      "byteLength": 832
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 32,
+      "byteLength": 416
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 33,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 34,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 35,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 36,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 37,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 38,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 39,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 40,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 41,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 42,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 43,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 44,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 45,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 46,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 47,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 48,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 49,
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 50,
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "buffer": 51,
+      "byteLength": 1176
+    }
+  ],
+  "buffers": [
+    {
+      "name": "INDEX",
+      "uri": "data:application/octet-stream;base64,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dwAAAHgAAAB/AAAAfwAAAH4AAAB3AAAAfgAAAH8AAACGAAAAhgAAAIUAAAB+AAAAhQAAAIYAAACNAAAAjQAAAIwAAACFAAAAYwAAAGQAAABrAAAAawAAAGoAAABjAAAAagAAAGsAAAByAAAAcgAAAHEAAABqAAAAcQAAAHIAAAB5AAAAeQAAAHgAAABxAAAAeAAAAHkAAACAAAAAgAAAAH8AAAB4AAAAfwAAAIAAAACHAAAAhwAAAIYAAAB/AAAAhgAAAIcAAACOAAAAjgAAAI0AAACGAAAAZAAAAGUAAABsAAAAbAAAAGsAAABkAAAAawAAAGwAAABzAAAAcwAAAHIAAABrAAAAcgAAAHMAAAB6AAAAegAAAHkAAAByAAAAeQAAAHoAAACBAAAAgQAAAIAAAAB5AAAAgAAAAIEAAACIAAAAiAAAAIcAAACAAAAAhwAAAIgAAACPAAAAjwAAAI4AAACHAAAAZQAAAGYAAABtAAAAbQAAAGwAAABlAAAAbAAAAG0AAAB0AAAAdAAAAHMAAABsAAAAcwAAAHQAAAB7AAAAewAAAHoAAABzAAAAegAAAHsAAACCAAAAggAAAIEAAAB6AAAAgQAAAIIAAACJAAAAiQAAAIgAAACBAAAAiAAAAIkAAACQAAAAkAAAAI8AAACIAAAAZgAAAGcAAABuAAAAbgAAAG0AAABmAAAAbQAAAG4AAAB1AAAAdQAAAHQAAABtAAAAdAAAAHUAAAB8AAAAfAAAAHsAAAB0AAAAewAAAHwAAACDAAAAgwAAAIIAAAB7AAAAggAAAIMAAACKAAAAigAAAIkAAACCAAAAiQAAAIoAAACRAAAAkQAAAJAAAACJAAAAZwAAAGgAAABvAAAAbwAAAG4AAABnAAAAbgAAAG8AAAB2AAAAdgAAAHUAAABuAAAAdQAAAHYAAAB9AAAAfQAAAHwAAAB1AAAAfAAAAH0AAACEAAAAhAAAAIMAAAB8AAAAgwAAAIQAAACLAAAAiwAAAIoAAACDAAAAigAAAIsAAACSAAAAkgAAAJEAAACKAAAAkwAAAJQAAACbAAAAmwAAAJoAAACTAAAAmgAAAJsAAACiAAAAogAAAKEAAACaAAAAoQAAAKIAAACpAAAAqQAAAKgAAAChAAAAqAAAAKkAAACwAAAAsAAAAK8AAACoAAAArwAAALAAAAC3AAAAtwAAALYAAACvAAAAtgAAALcAAAC+AAAAvgAAAL0AAAC2AAAAlAAAAJUAAACcAAAAnAAAAJsAAACUAAAAmwAAAJwAAACjAAAAowAAAKIAAACbAAAAogAAAKMAAACqAAAAqgAAAKkAAACiAAAAqQAAAKoAAACxAAAAsQAAALAAAACpAAAAsAAAALEAAAC4AAAAuAAAALcAAACwAAAAtwAAALgAAAC/AAAAvwAAAL4AAAC3AAAAlQAAAJYAAACdAAAAnQAAAJwAAACVAAAAnAAAAJ0AAACkAAAApAAAAKMAAACcAAAAowAAAKQAAACrAAAAqwAAAKoAAACjAAAAqgAAAKsAAACyAAAAsgAAALEAAACqAAAAsQAAALIAAAC5AAAAuQAAALgAAACxAAAAuAAAALkAAADAAAAAwAAAAL8AAAC4AAAAlgAAAJcAAACeAAAAngAAAJ0AAACWAAAAnQAAAJ4AAAClAAAApQAAAKQAAACdAAAApAAAAKUAAACsAAAArAAAAKsAAACkAAAAqwAAAKwAAACzAAAAswAAALIAAACrAAAAsgAAALMAAAC6AAAAugAAALkAAACyAAAAuQAAALoAAADBAAAAwQAAAMAAAAC5AAAAlwAAAJgAAACfAAAAnwAAAJ4AAACXAAAAngAAAJ8AAACmAAAApgAAAKUAAACeAAAApQAAAKYAAACtAAAArQAAAKwAAAClAAAArAAAAK0AAAC0AAAAtAAAALMAAACsAAAAswAAALQAAAC7AAAAuwAAALoAAACzAAAAugAAALsAAADCAAAAwgAAAMEAAAC6AAAAmAAAAJkAAACgAAAAoAAAAJ8AAACYAAAAnwAAAKAAAACnAAAApwAAAKYAAACfAAAApgAAAKcAAACuAAAArgAAAK0AAACmAAAArQAAAK4AAAC1AAAAtQAAALQAAACtAAAAtAAAALUAAAC8AAAAvAAAALsAAAC0AAAAuwAAALwAAADDAAAAwwAAAMIAAAC7AAAAxAAAAMUAAADMAAAAzAAAAMsAAADEAAAAywAAAMwAAADTAAAA0wAAANIAAADLAAAA0gAAANMAAADaAAAA2gAAANkAAADSAAAA2QAAANoAAADhAAAA4QAAAOAAAADZAAAA4AAAAOEAAADoAAAA6AAAAOcAAADgAAAA5wAAAOgAAADvAAAA7wAAAO4AAADnAAAAxQAAAMYAAADNAAAAzQAAAMwAAADFAAAAzAAAAM0AAADUAAAA1AAAANMAAADMAAAA0wAAANQAAADbAAAA2wAAANoAAADTAAAA2gAAANsAAADiAAAA4gAAAOEAAADaAAAA4QAAAOIAAADpAAAA6QAAAOgAAADhAAAA6AAAAOkAAADwAAAA8AAAAO8AAADoAAAAxgAAAMcAAADOAAAAzgAAAM0AAADGAAAAzQAAAM4AAADVAAAA1QAAANQAAADNAAAA1AAAANUAAADcAAAA3AAAANsAAADUAAAA2wAAANwAAADjAAAA4wAAAOIAAADbAAAA4gAAAOMAAADqAAAA6gAAAOkAAADiAAAA6QAAAOoAAADxAAAA8QAAAPAAAADpAAAAxwAAAMgAAADPAAAAzwAAAM4AAADHAAAAzgAAAM8AAADWAAAA1gAAANUAAADOAAAA1QAAANYAAADdAAAA3QAAANwAAADVAAAA3AAAAN0AAADkAAAA5AAAAOMAAADcAAAA4wAAAOQAAADrAAAA6wAAAOoAAADjAAAA6gAAAOsAAADyAAAA8gAAAPEAAADqAAAAyAAAAMkAAADQAAAA0AAAAM8AAADIAAAAzwAAANAAAADXAAAA1wAAANYAAADPAAAA1gAAANcAAADeAAAA3gAAAN0AAADWAAAA3QAAAN4AAADlAAAA5QAAAOQAAADdAAAA5AAAAOUAAADsAAAA7AAAAOsAAADkAAAA6wAAAOwAAADzAAAA8wAAAPIAAADrAAAAyQAAAMoAAADRAAAA0QAAANAAAADJAAAA0AAAANEAAADYAAAA2AAAANcAAADQAAAA1wAAANgAAADfAAAA3wAAAN4AAADXAAAA3gAAAN8AAADmAAAA5gAAAOUAAADeAAAA5QAAAOYAAADtAAAA7QAAAOwAAADlAAAA7AAAAO0AAAD0AAAA9AAAAPMAAADsAAAA9QAAAPYAAAD9AAAA/QAAAPwAAAD1AAAA/AAAAP0AAAAEAQAABAEAAAMBAAD8AAAAAwEAAAQBAAALAQAACwEAAAoBAAADAQAACgEAAAsBAAASAQAAEgEAABEBAAAKAQAAEQEAABIBAAAZAQAAGQEAABgBAAARAQAAGAEAABkBAAAgAQAAIAEAAB8BAAAYAQAA9gAAAPcAAAD+AAAA/gAAAP0AAAD2AAAA/QAAAP4AAAAFAQAABQEAAAQBAAD9AAAABAEAAAUBAAAMAQAADAEAAAsBAAAEAQAACwEAAAwBAAATAQAAEwEAABIBAAALAQAAEgEAABMBAAAaAQAAGgEAABkBAAASAQAAGQEAABoBAAAhAQAAIQEAACABAAAZAQAA9wAAAPgAAAD/AAAA/wAAAP4AAAD3AAAA/gAAAP8AAAAGAQAABgEAAAUBAAD+AAAABQEAAAYBAAANAQAADQEAAAwBAAAFAQAADAEAAA0BAAAUAQAAFAEAABMBAAAMAQAAEwEAABQBAAAbAQAAGwEAABoBAAATAQAAGgEAABsBAAAiAQAAIgEAACEBAAAaAQAA+AAAAPkAAAAAAQAAAAEAAP8AAAD4AAAA/wAAAAABAAAHAQAABwEAAAYBAAD/AAAABgEAAAcBAAAOAQAADgEAAA0BAAAGAQAADQEAAA4BAAAVAQAAFQEAABQBAAANAQAAFAEAABUBAAAcAQAAHAEAABsBAAAUAQAAGwEAABwBAAAjAQAAIwEAACIBAAAbAQAA+QAAAPoAAAABAQAAAQEAAAABAAD5AAAAAAEAAAEBAAAIAQAACAEAAAcBAAAAAQAABwEAAAgBAAAPAQAADwEAAA4BAAAHAQAADgEAAA8BAAAWAQAAFgEAABUBAAAOAQAAFQEAABYBAAAdAQAAHQEAABwBAAAVAQAAHAEAAB0BAAAkAQAAJAEAACMBAAAcAQAA+gAAAPsAAAACAQAAAgEAAAEBAAD6AAAAAQEAAAIBAAAJAQAACQEAAAgBAAABAQAACAEAAAkBAAAQAQAAEAEAAA8BAAAIAQAADwEAABABAAAXAQAAFwEAABYBAAAPAQAAFgEAABcBAAAeAQAAHgEAAB0BAAAWAQAAHQEAAB4BAAAlAQAAJQEAACQBAAAdAQAA",
+      "byteLength": 5184
+    },
+    {
+      "name": "POSITION",
+      "uri": "data:application/octet-stream;base64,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8wS1vgAAAIDzBLW++DCwvvfr6r34MLC+97yjvkhRWr73vKO+Os2TvjrNk746zZO+97yjvve8oz5IUVq+ckS6vkJbeD5CW3i+s0HNvnfWCD531oi+QAHVvgAAAIDVAI6+s0HNvnjWCL531oi+ckS6vkJbeL5CW3i+97yjvve8o75IUVq++DCwvvgwsD706+q9s0HNvnfWiD531gi+i4/nvrFfGj6xXxq+6dzyvgAAAICb6CG+i4/nvrNfGr6xXxq+s0HNvnfWiL531gi++DCwvvgwsL706+q98wS1vvMEtT4AAAAAQAHVvtUAjj4AAAAA6dzyvpvoIT4AAAAAAAAAvwAAAAAAAAAA6dzyvp3oIb4AAAAAQAHVvtUAjr4AAAAA8wS1vvMEtb4AAAAA+DCwvvgwsD736+o9s0HNvnfWiD541gg+i4/nvrFfGj6zXxo+6dzyvgAAAACd6CE+i4/nvrNfGr6zXxo+s0HNvnfWiL541gg++DCwvvgwsL736+o997yjvve8oz5IUVo+ckS6vkJbeD5CW3g+s0HNvnfWCD531og+QAHVvgAAAADVAI4+s0HNvnjWCL531og+ckS6vkJbeL5CW3g+97yjvve8o75IUVo+Os2TvjrNkz46zZM+97yjvkhRWj73vKM++DCwvvTr6j34MLA+8wS1vgAAAADzBLU++DCwvvfr6r34MLA+97yjvkhRWr73vKM+Os2TvjrNk746zZM+Os2TvjrNk746zZM+97yjvve8o75IUVo++DCwvvgwsL706+o98wS1vvMEtb4AAACA+DCwvvgwsL736+q997yjvve8o75IUVq+Os2TvjrNk746zZO+SFFavve8o773vKM+Qlt4vnJEur5CW3g+d9aIvrNBzb531gg+1QCOvkAB1b4AAACAd9aIvrNBzb541gi+Qlt4vnJEur5CW3i+SFFavve8o773vKO+9OvqvfgwsL74MLA+d9YIvrNBzb531og+sV8avouP576xXxo+m+ghvunc8r4AAACAsV8avouP576zXxq+d9YIvrNBzb531oi+9OvqvfgwsL74MLC+AAAAAPMEtb7zBLU+AAAAAEAB1b7VAI4+AAAAAOnc8r6b6CE+AAAAAAAAAL8AAAAAAAAAAOnc8r6d6CG+AAAAAEAB1b7VAI6+AAAAAPMEtb7zBLW+9+vqPfgwsL74MLA+eNYIPrNBzb531og+s18aPouP576xXxo+neghPunc8r4AAAAAs18aPouP576zXxq+eNYIPrNBzb531oi+9+vqPfgwsL74MLC+SFFaPve8o773vKM+Qlt4PnJEur5CW3g+d9aIPrNBzb531gg+1QCOPkAB1b4AAAAAd9aIPrNBzb541gi+Qlt4PnJEur5CW3i+SFFaPve8o773vKO+Os2TPjrNk746zZM+97yjPve8o75IUVo++DCwPvgwsL706+o98wS1PvMEtb4AAAAA+DCwPvgwsL736+q997yjPve8o75IUVq+Os2TPjrNk746zZO+Os2TPjrNk746zZO+SFFaPve8o773vKO+9OvqPfgwsL74MLC+AAAAgPMEtb7zBLW+9+vqvfgwsL74MLC+SFFavve8o773vKO+Os2TvjrNk746zZO+97yjPkhRWr73vKO+Qlt4PkJbeL5yRLq+d9YIPnfWiL6zQc2+AAAAgNUAjr5AAdW+eNYIvnfWiL6zQc2+Qlt4vkJbeL5yRLq+97yjvkhRWr73vKO++DCwPvTr6r34MLC+d9aIPnfWCL6zQc2+sV8aPrFfGr6Lj+e+AAAAgJvoIb7p3PK+s18avrFfGr6Lj+e+d9aIvnfWCL6zQc2++DCwvvTr6r34MLC+8wS1PgAAAADzBLW+1QCOPgAAAABAAdW+m+ghPgAAAADp3PK+AAAAAAAAAAAAAAC/neghvgAAAADp3PK+1QCOvgAAAABAAdW+8wS1vgAAAADzBLW++DCwPvfr6j34MLC+d9aIPnjWCD6zQc2+sV8aPrNfGj6Lj+e+AAAAAJ3oIT7p3PK+s18avrNfGj6Lj+e+d9aIvnjWCD6zQc2++DCwvvfr6j34MLC+97yjPkhRWj73vKO+Qlt4PkJbeD5yRLq+d9YIPnfWiD6zQc2+AAAAANUAjj5AAdW+eNYIvnfWiD6zQc2+Qlt4vkJbeD5yRLq+97yjvkhRWj73vKO+Os2TPjrNkz46zZO+SFFaPve8oz73vKO+9OvqPfgwsD74MLC+AAAAAPMEtT7zBLW+9+vqvfgwsD74MLC+SFFavve8oz73vKO+Os2TvjrNkz46zZO+",
+      "byteLength": 3528
+    },
+    {
+      "name": "NORMAL",
+      "uri": "data:application/octet-stream;base64,TCYTP0wmE79MJhO/jEYjP2az2b6NRiO/vl4vP6jTab6+Xi+/1mo1PwAAAADWajW/vl4vP6jTaT6+Xi+/jEYjP2iz2T6NRiO/TCYTP0wmEz9MJhO/jEYjP41GI79ms9m+5nI5P+jz+b7o8/m+NptNPyQSib4kEgm/VqtVPwAAAAA0Gg2/NptNPyQSiT4kEgm/5nI5P+jz+T7o8/m+jEYjP4xGIz9ms9m+vl4vP75eL7+o02m+NptNPyQSCb8kEom+oM9nP2Qymb5kMpm+yONxPwAAAACGQqG+oM9nP2QymT5kMpm+NptNPyQSCT8kEom+vl4vP75eLz+o02m+1mo1P9ZqNb8AAAAAVqtVPzQaDb8AAAAAyONxP4ZCob4AAAAAAACAPwAAAAAAAAAAyONxP4RCoT4AAAAAVqtVPzQaDT8AAAAA1mo1P9ZqNT8AAAAAvl4vP75eL7+o02k+NptNPyQSCb8kEok+oM9nP2Qymb5kMpk+yONxPwAAAACEQqE+oM9nP2QymT5kMpk+NptNPyQSCT8kEok+vl4vP75eLz+o02k+jEYjP41GI79os9k+5nI5P+jz+b7o8/k+NptNPyQSib4kEgk/VqtVPwAAAAA0Gg0/NptNPyQSiT4kEgk/5nI5P+jz+T7o8/k+jEYjP4xGIz9os9k+TCYTP0wmE79MJhM/jEYjP2az2b6MRiM/vl4vP6jTab6+Xi8/1mo1PwAAAADWajU/vl4vP6jTaT6+Xi8/jEYjP2iz2T6MRiM/TCYTP0wmEz9MJhM/TCYTv0wmEz9MJhO/jUYjv4xGIz9ms9m+vl4vv75eLz+o02m+1mo1v9ZqNT8AAAAAvl4vv75eLz+o02k+jUYjv4xGIz9os9k+TCYTv0wmEz9MJhM/ZrPZvoxGIz+NRiO/6PP5vuZyOT/o8/m+JBIJvzabTT8kEom+NBoNv1arVT8AAAAAJBIJvzabTT8kEok+6PP5vuZyOT/o8/k+ZrPZvoxGIz+MRiM/qNNpvr5eLz++Xi+/JBKJvjabTT8kEgm/ZDKZvqDPZz9kMpm+hkKhvsjjcT8AAAAAZDKZvqDPZz9kMpk+JBKJvjabTT8kEgk/qNNpvr5eLz++Xi8/AAAAANZqNT/WajW/AAAAAFarVT80Gg2/AAAAAMjjcT+GQqG+AAAAAAAAgD8AAAAAAAAAAMjjcT+EQqE+AAAAAFarVT80Gg0/AAAAANZqNT/WajU/qNNpPr5eLz++Xi+/JBKJPjabTT8kEgm/ZDKZPqDPZz9kMpm+hEKhPsjjcT8AAAAAZDKZPqDPZz9kMpk+JBKJPjabTT8kEgk/qNNpPr5eLz++Xi8/aLPZPoxGIz+NRiO/6PP5PuZyOT/o8/m+JBIJPzabTT8kEom+NBoNP1arVT8AAAAAJBIJPzabTT8kEok+6PP5PuZyOT/o8/k+aLPZPoxGIz+MRiM/TCYTP0wmEz9MJhO/jEYjP4xGIz9ms9m+vl4vP75eLz+o02m+1mo1P9ZqNT8AAAAAvl4vP75eLz+o02k+jEYjP4xGIz9os9k+TCYTP0wmEz9MJhM/TCYTv0wmE79MJhM/ZrPZvo1GI7+MRiM/qNNpvr5eL7++Xi8/AAAAANZqNb/WajU/qNNpPr5eL7++Xi8/aLPZPo1GI7+MRiM/TCYTP0wmE79MJhM/jUYjv2az2b6MRiM/6PP5vujz+b7mcjk/JBKJviQSCb82m00/AAAAADQaDb9Wq1U/JBKJPiQSCb82m00/6PP5Pujz+b7mcjk/jEYjP2az2b6MRiM/vl4vv6jTab6+Xi8/JBIJvyQSib42m00/ZDKZvmQymb6gz2c/AAAAAIZCob7I43E/ZDKZPmQymb6gz2c/JBIJPyQSib42m00/vl4vP6jTab6+Xi8/1mo1vwAAAADWajU/NBoNvwAAAABWq1U/hkKhvgAAAADI43E/AAAAAAAAAAAAAIA/hEKhPgAAAADI43E/NBoNPwAAAABWq1U/1mo1PwAAAADWajU/vl4vv6jTaT6+Xi8/JBIJvyQSiT42m00/ZDKZvmQymT6gz2c/AAAAAIRCoT7I43E/ZDKZPmQymT6gz2c/JBIJPyQSiT42m00/vl4vP6jTaT6+Xi8/jUYjv2iz2T6MRiM/6PP5vujz+T7mcjk/JBKJviQSCT82m00/AAAAADQaDT9Wq1U/JBKJPiQSCT82m00/6PP5Pujz+T7mcjk/jEYjP2iz2T6MRiM/TCYTv0wmEz9MJhM/ZrPZvoxGIz+MRiM/qNNpvr5eLz++Xi8/AAAAANZqNT/WajU/qNNpPr5eLz++Xi8/aLPZPoxGIz+MRiM/TCYTP0wmEz9MJhM/TCYTv0wmEz9MJhO/jUYjv2iz2T6NRiO/vl4vv6jTaT6+Xi+/1mo1vwAAAADWajW/vl4vv6jTab6+Xi+/jUYjv2az2b6NRiO/TCYTv0wmE79MJhO/jUYjv4xGIz9ms9m+5nI5v+jz+T7o8/m+NptNvyQSiT4kEgm/V6tVvwAAAAA0Gg2/NptNvyQSib4kEgm/5nI5v+jz+b7o8/m+jUYjv41GI79ms9m+vl4vv75eLz+o02m+NptNvyQSCT8kEom+n89nv2QymT5kMpm+yONxvwAAAACGQqG+n89nv2Qymb5kMpm+NptNvyQSCb8kEom+vl4vv75eL7+o02m+1mo1v9ZqNT8AAAAAV6tVvzQaDT8AAAAAyONxv4RCoT4AAAAAAACAvwAAAAAAAAAAyONxv4ZCob4AAAAAV6tVvzQaDb8AAAAA1mo1v9ZqNb8AAAAAvl4vv75eLz+o02k+NptNvyQSCT8kEok+n89nv2QymT5kMpk+yONxvwAAAACEQqE+n89nv2Qymb5kMpk+NptNvyQSCb8kEok+vl4vv75eL7+o02k+jUYjv4xGIz9os9k+5nI5v+jz+T7o8/k+NptNvyQSiT4kEgk/V6tVvwAAAAA0Gg0/NptNvyQSib4kEgk/5nI5v+jz+b7o8/k+jUYjv41GI79os9k+TCYTv0wmEz9MJhM/jUYjv2iz2T6MRiM/vl4vv6jTaT6+Xi8/1mo1vwAAAADWajU/vl4vv6jTab6+Xi8/jUYjv2az2b6MRiM/TCYTv0wmE79MJhM/TCYTv0wmE79MJhM/jUYjv41GI79os9k+vl4vv75eL7+o02k+1mo1v9ZqNb8AAAAAvl4vv75eL7+o02m+jUYjv41GI79ms9m+TCYTv0wmE79MJhO/ZrPZvo1GI7+MRiM/6PP5vuZyOb/o8/k+JBIJvzabTb8kEok+NBoNv1erVb8AAAAAJBIJvzabTb8kEom+6PP5vuZyOb/o8/m+ZrPZvo1GI7+NRiO/qNNpvr5eL7++Xi8/JBKJvjabTb8kEgk/ZDKZvp/PZ79kMpk+hkKhvsjjcb8AAAAAZDKZvp/PZ79kMpm+JBKJvjabTb8kEgm/qNNpvr5eL7++Xi+/AAAAANZqNb/WajU/AAAAAFerVb80Gg0/AAAAAMjjcb+EQqE+AAAAAAAAgL8AAAAAAAAAAMjjcb+GQqG+AAAAAFerVb80Gg2/AAAAANZqNb/WajW/qNNpPr5eL7++Xi8/JBKJPjabTb8kEgk/ZDKZPp/PZ79kMpk+hEKhPsjjcb8AAAAAZDKZPp/PZ79kMpm+JBKJPjabTb8kEgm/qNNpPr5eL7++Xi+/aLPZPo1GI7+MRiM/6PP5PuZyOb/o8/k+JBIJPzabTb8kEok+NBoNP1erVb8AAAAAJBIJPzabTb8kEom+6PP5PuZyOb/o8/m+aLPZPo1GI7+NRiO/TCYTP0wmE79MJhM/jEYjP41GI79os9k+vl4vP75eL7+o02k+1mo1P9ZqNb8AAAAAvl4vP75eL7+o02m+jEYjP41GI79ms9m+TCYTP0wmE79MJhO/TCYTP0wmE79MJhO/aLPZPo1GI7+NRiO/qNNpPr5eL7++Xi+/AAAAANZqNb/WajW/qNNpvr5eL7++Xi+/ZrPZvo1GI7+NRiO/TCYTv0wmE79MJhO/jEYjP2az2b6NRiO/6PP5Pujz+b7mcjm/JBKJPiQSCb82m02/AAAAADQaDb9Xq1W/JBKJviQSCb82m02/6PP5vujz+b7mcjm/jUYjv2az2b6NRiO/vl4vP6jTab6+Xi+/JBIJPyQSib42m02/ZDKZPmQymb6fz2e/AAAAAIZCob7I43G/ZDKZvmQymb6fz2e/JBIJvyQSib42m02/vl4vv6jTab6+Xi+/1mo1PwAAAADWajW/NBoNPwAAAABXq1W/hEKhPgAAAADI43G/AAAAAAAAAAAAAIC/hkKhvgAAAADI43G/NBoNvwAAAABXq1W/1mo1vwAAAADWajW/vl4vP6jTaT6+Xi+/JBIJPyQSiT42m02/ZDKZPmQymT6fz2e/AAAAAIRCoT7I43G/ZDKZvmQymT6fz2e/JBIJvyQSiT42m02/vl4vv6jTaT6+Xi+/jEYjP2iz2T6NRiO/6PP5Pujz+T7mcjm/JBKJPiQSCT82m02/AAAAADQaDT9Xq1W/JBKJviQSCT82m02/6PP5vujz+T7mcjm/jUYjv2iz2T6NRiO/TCYTP0wmEz9MJhO/aLPZPoxGIz+NRiO/qNNpPr5eLz++Xi+/AAAAANZqNT/WajW/qNNpvr5eLz++Xi+/ZrPZvoxGIz+NRiO/TCYTv0wmEz9MJhO/",
+      "byteLength": 3528
+    },
+    {
+      "name": "TEXCOORD_0",
+      "uri": "data:application/octet-stream;base64,AAAAAAAAAACrqio+AAAAAKuqqj4AAAAAAAAAPwAAAACrqio/AAAAAFZVVT8AAAAAAACAPwAAAAAAAAAAq6oqPquqKj6rqio+q6qqPquqKj4AAAA/q6oqPquqKj+rqio+VlVVP6uqKj4AAIA/q6oqPgAAAACrqqo+q6oqPquqqj6rqqo+q6qqPgAAAD+rqqo+q6oqP6uqqj5WVVU/q6qqPgAAgD+rqqo+AAAAAAAAAD+rqio+AAAAP6uqqj4AAAA/AAAAPwAAAD+rqio/AAAAP1ZVVT8AAAA/AACAPwAAAD8AAAAAq6oqP6uqKj6rqio/q6qqPquqKj8AAAA/q6oqP6uqKj+rqio/VlVVP6uqKj8AAIA/q6oqPwAAAABWVVU/q6oqPlZVVT+rqqo+VlVVPwAAAD9WVVU/q6oqP1ZVVT9WVVU/VlVVPwAAgD9WVVU/AAAAAAAAgD+rqio+AACAP6uqqj4AAIA/AAAAPwAAgD+rqio/AACAP1ZVVT8AAIA/AACAPwAAgD8AAAAAAAAAAKuqKj4AAAAAq6qqPgAAAAAAAAA/AAAAAKuqKj8AAAAAVlVVPwAAAAAAAIA/AAAAAAAAAACrqio+q6oqPquqKj6rqqo+q6oqPgAAAD+rqio+q6oqP6uqKj5WVVU/q6oqPgAAgD+rqio+AAAAAKuqqj6rqio+q6qqPquqqj6rqqo+AAAAP6uqqj6rqio/q6qqPlZVVT+rqqo+AACAP6uqqj4AAAAAAAAAP6uqKj4AAAA/q6qqPgAAAD8AAAA/AAAAP6uqKj8AAAA/VlVVPwAAAD8AAIA/AAAAPwAAAACrqio/q6oqPquqKj+rqqo+q6oqPwAAAD+rqio/q6oqP6uqKj9WVVU/q6oqPwAAgD+rqio/AAAAAFZVVT+rqio+VlVVP6uqqj5WVVU/AAAAP1ZVVT+rqio/VlVVP1ZVVT9WVVU/AACAP1ZVVT8AAAAAAACAP6uqKj4AAIA/q6qqPgAAgD8AAAA/AACAP6uqKj8AAIA/VlVVPwAAgD8AAIA/AACAPwAAAAAAAAAAq6oqPgAAAACrqqo+AAAAAAAAAD8AAAAAq6oqPwAAAABWVVU/AAAAAAAAgD8AAAAAAAAAAKuqKj6rqio+q6oqPquqqj6rqio+AAAAP6uqKj6rqio/q6oqPlZVVT+rqio+AACAP6uqKj4AAAAAq6qqPquqKj6rqqo+q6qqPquqqj4AAAA/q6qqPquqKj+rqqo+VlVVP6uqqj4AAIA/q6qqPgAAAAAAAAA/q6oqPgAAAD+rqqo+AAAAPwAAAD8AAAA/q6oqPwAAAD9WVVU/AAAAPwAAgD8AAAA/AAAAAKuqKj+rqio+q6oqP6uqqj6rqio/AAAAP6uqKj+rqio/q6oqP1ZVVT+rqio/AACAP6uqKj8AAAAAVlVVP6uqKj5WVVU/q6qqPlZVVT8AAAA/VlVVP6uqKj9WVVU/VlVVP1ZVVT8AAIA/VlVVPwAAAAAAAIA/q6oqPgAAgD+rqqo+AACAPwAAAD8AAIA/q6oqPwAAgD9WVVU/AACAPwAAgD8AAIA/AAAAAAAAAACrqio+AAAAAKuqqj4AAAAAAAAAPwAAAACrqio/AAAAAFZVVT8AAAAAAACAPwAAAAAAAAAAq6oqPquqKj6rqio+q6qqPquqKj4AAAA/q6oqPquqKj+rqio+VlVVP6uqKj4AAIA/q6oqPgAAAACrqqo+q6oqPquqqj6rqqo+q6qqPgAAAD+rqqo+q6oqP6uqqj5WVVU/q6qqPgAAgD+rqqo+AAAAAAAAAD+rqio+AAAAP6uqqj4AAAA/AAAAPwAAAD+rqio/AAAAP1ZVVT8AAAA/AACAPwAAAD8AAAAAq6oqP6uqKj6rqio/q6qqPquqKj8AAAA/q6oqP6uqKj+rqio/VlVVP6uqKj8AAIA/q6oqPwAAAABWVVU/q6oqPlZVVT+rqqo+VlVVPwAAAD9WVVU/q6oqP1ZVVT9WVVU/VlVVPwAAgD9WVVU/AAAAAAAAgD+rqio+AACAP6uqqj4AAIA/AAAAPwAAgD+rqio/AACAP1ZVVT8AAIA/AACAPwAAgD8AAAAAAAAAAKuqKj4AAAAAq6qqPgAAAAAAAAA/AAAAAKuqKj8AAAAAVlVVPwAAAAAAAIA/AAAAAAAAAACrqio+q6oqPquqKj6rqqo+q6oqPgAAAD+rqio+q6oqP6uqKj5WVVU/q6oqPgAAgD+rqio+AAAAAKuqqj6rqio+q6qqPquqqj6rqqo+AAAAP6uqqj6rqio/q6qqPlZVVT+rqqo+AACAP6uqqj4AAAAAAAAAP6uqKj4AAAA/q6qqPgAAAD8AAAA/AAAAP6uqKj8AAAA/VlVVPwAAAD8AAIA/AAAAPwAAAACrqio/q6oqPquqKj+rqqo+q6oqPwAAAD+rqio/q6oqP6uqKj9WVVU/q6oqPwAAgD+rqio/AAAAAFZVVT+rqio+VlVVP6uqqj5WVVU/AAAAP1ZVVT+rqio/VlVVP1ZVVT9WVVU/AACAP1ZVVT8AAAAAAACAP6uqKj4AAIA/q6qqPgAAgD8AAAA/AACAP6uqKj8AAIA/VlVVPwAAgD8AAIA/AACAPwAAAAAAAAAAq6oqPgAAAACrqqo+AAAAAAAAAD8AAAAAq6oqPwAAAABWVVU/AAAAAAAAgD8AAAAAAAAAAKuqKj6rqio+q6oqPquqqj6rqio+AAAAP6uqKj6rqio/q6oqPlZVVT+rqio+AACAP6uqKj4AAAAAq6qqPquqKj6rqqo+q6qqPquqqj4AAAA/q6qqPquqKj+rqqo+VlVVP6uqqj4AAIA/q6qqPgAAAAAAAAA/q6oqPgAAAD+rqqo+AAAAPwAAAD8AAAA/q6oqPwAAAD9WVVU/AAAAPwAAgD8AAAA/AAAAAKuqKj+rqio+q6oqP6uqqj6rqio/AAAAP6uqKj+rqio/q6oqP1ZVVT+rqio/AACAP6uqKj8AAAAAVlVVP6uqKj5WVVU/q6qqPlZVVT8AAAA/VlVVP6uqKj9WVVU/VlVVP1ZVVT8AAIA/VlVVPwAAAAAAAIA/q6oqPgAAgD+rqqo+AACAPwAAAD8AAIA/q6oqPwAAgD9WVVU/AACAPwAAgD8AAIA/",
+      "byteLength": 2352
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///",
+      "byteLength": 1176
+    },
+    {
+      "name": "INDEX",
+      "uri": "data:application/octet-stream;base64,AAAAAAEAAAACAAAAAgAAAAMAAAAAAAAABAAAAAUAAAAGAAAABgAAAAcAAAAEAAAACAAAAAkAAAAKAAAACgAAAAsAAAAIAAAADAAAAA0AAAAOAAAADgAAAA8AAAAMAAAAEAAAABEAAAASAAAAEgAAABMAAAAQAAAAFAAAABUAAAAWAAAAFgAAABcAAAAUAAAA",
+      "byteLength": 144
+    },
+    {
+      "name": "POSITION",
+      "uri": "data:application/octet-stream;base64,AAAAPwAAAD8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAC/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAvwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAD8AAAC/AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAPwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAvwAAAL8AAAC/AAAAvwAAAD8AAAC/AAAAPwAAAD8AAAC/AAAAPwAAAL8AAAC/AAAAvwAAAL8AAAC/",
+      "byteLength": 288
+    },
+    {
+      "name": "NORMAL",
+      "uri": "data:application/octet-stream;base64,AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/",
+      "byteLength": 288
+    },
+    {
+      "name": "TEXCOORD_0",
+      "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAACAPwAAgD8AAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAIA/AACAPwAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAACAPwAAgD8AAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAIA/AACAPwAAAAAAAIA/",
+      "byteLength": 192
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///YSP//2Ej//9hI///",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,RERE/0RERP9ERET/RERE/0RERP9ERET/RERE/0RERP9ERET/RERE/0RERP9ERET/RERE/0RERP9ERET/RERE/0RERP9ERET/RERE/0RERP9ERET/RERE/0RERP9ERET/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/C/9k/wv/ZP8L/2T/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,bN3//2zd//9s3f//bN3//2zd//9s3f//bN3//2zd//9s3f//bN3//2zd//9s3f//bN3//2zd//9s3f//bN3//2zd//9s3f//bN3//2zd//9s3f//bN3//2zd//9s3f//",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//bo3//26N//9ujf//",
+      "byteLength": 1176
+    },
+    {
+      "name": "INDEX",
+      "uri": "data:application/octet-stream;base64,AAAAAAEAAAACAAAAAgAAAAMAAAAEAAAABQAAAAYAAAAHAAAABwAAAAgAAAAJAAAACQAAAAoAAAALAAAABwAAAAwAAAAFAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEgAAABMAAAAUAAAAEAAAABUAAAAWAAAAFwAAABgAAAAZAAAAFAAAABkAAAASAAAAFwAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAACAAAAAhAAAAIgAAACMAAAAkAAAAJAAAACUAAAAmAAAAJgAAACcAAAAkAAAAKAAAACkAAAAmAAAAKgAAACsAAAAsAAAALAAAAC0AAAAuAAAALgAAAC8AAAAwAAAAKgAAADEAAAAyAAAAMwAAADQAAAA1AAAANQAAADYAAAA3AAAAOAAAADcAAAAwAAAAOQAAADoAAAA7AAAAOgAAADwAAAA7AAAAPQAAAD4AAAA/AAAAPwAAAEAAAABBAAAAQgAAAEMAAABEAAAARQAAAEYAAABCAAAARwAAAEgAAABFAAAAPwAAAEkAAAA9AAAAQQAAAEoAAAA/AAAASwAAAEwAAABNAAAATgAAAE8AAABNAAAAUAAAAFEAAABSAAAAUwAAAFQAAABVAAAAUAAAAFYAAABXAAAAWAAAAFkAAABaAAAAWwAAAFwAAABdAAAAXgAAAF8AAABgAAAAYAAAAGEAAABiAAAAYgAAAGMAAABkAAAAZQAAAGYAAABnAAAAWwAAAGgAAABlAAAAXQAAAGkAAABbAAAAagAAAGsAAABsAAAAbAAAAG0AAABuAAAAbAAAAG8AAABqAAAAcAAAAHEAAABuAAAAcgAAAHMAAAB0AAAAdQAAAHYAAAB3AAAAcgAAAHgAAAB5AAAAegAAAHsAAAB8AAAAfQAAAH4AAAB8AAAAfwAAAIAAAACBAAAAfwAAAIIAAACDAAAAgQAAAIQAAAB/AAAAhQAAAIYAAACHAAAAiAAAAIYAAACFAAAAiQAAAIoAAACLAAAAhQAAAIwAAACIAAAAjQAAAI4AAACPAAAAkAAAAJEAAACMAAAAkgAAAJMAAACUAAAAlQAAAJYAAACRAAAAlwAAAJgAAACVAAAAmQAAAJoAAACbAAAAnAAAAJ0AAACUAAAAmwAAAJ4AAACZAAAAnQAAAJ8AAACbAAAAoAAAAKEAAACiAAAAogAAAKMAAACkAAAApAAAAKUAAACmAAAApwAAAKgAAACpAAAAqgAAAKsAAACsAAAArQAAAK4AAACvAAAAsAAAALEAAACuAAAAsgAAALMAAACwAAAArAAAALQAAACqAAAAtQAAALYAAAC3AAAArQAAALgAAACsAAAAtwAAALkAAAC6AAAArwAAALsAAACtAAAAugAAALwAAAC9AAAAtwAAAL4AAAC1AAAAugAAAL8AAAC3AAAAwAAAAMEAAADCAAAAwgAAAMMAAADEAAAAxAAAAMUAAADGAAAAxwAAAMgAAADJAAAAygAAAMsAAADMAAAAzQAAAM4AAADPAAAAzwAAANAAAADRAAAAzAAAANIAAADKAAAAzAAAANMAAADSAAAA0gAAANQAAADKAAAA1QAAAMoAAADUAAAA1QAAANQAAADRAAAA1QAAANEAAADQAAAAzwAAANYAAADQAAAAzgAAANYAAADPAAAA1gAAAM4AAADXAAAAzgAAAM0AAADXAAAA1wAAAM0AAADYAAAA1wAAANgAAADZAAAAywAAANoAAADMAAAA2gAAAMsAAADJAAAAywAAAMoAAADJAAAAyQAAAMoAAADVAAAAxwAAAMkAAADVAAAA1QAAANAAAADHAAAAxwAAANAAAADbAAAA2wAAANAAAADWAAAA2wAAANYAAADcAAAA3AAAANYAAADXAAAA3AAAANcAAADdAAAA3QAAANcAAADZAAAA3gAAAN0AAADZAAAAxgAAANoAAADJAAAAxgAAAMkAAADEAAAAyAAAAMQAAADJAAAAxAAAAMgAAADCAAAAyAAAAMcAAADCAAAAxwAAANsAAADCAAAAwgAAANsAAADAAAAA2wAAANwAAADAAAAAwAAAANwAAADfAAAA3wAAANwAAADdAAAA3wAAAN0AAAC/AAAAvwAAAN0AAADeAAAAvwAAAN4AAAC+AAAAxQAAAOAAAADGAAAA4AAAAMUAAADhAAAAxQAAAMQAAADhAAAAwwAAAOEAAADEAAAA4QAAAMMAAADiAAAAwwAAAMIAAADiAAAAwQAAAOIAAADCAAAA4gAAAMEAAAC9AAAAwQAAAMAAAAC9AAAAvQAAAMAAAADfAAAAvQAAAN8AAAC6AAAA3wAAAL8AAAC6AAAAvwAAAL4AAAC3AAAA4wAAAOAAAADhAAAA4wAAAOEAAADkAAAA5AAAAOEAAADiAAAA5AAAAOIAAACzAAAAswAAAOIAAAC9AAAAswAAAL0AAACvAAAAvAAAALsAAAC9AAAAuwAAAK8AAAC9AAAAuwAAALwAAACtAAAAugAAAK0AAAC8AAAAuQAAALgAAAC6AAAAuAAAAK0AAAC6AAAAuAAAALkAAACsAAAAuQAAALcAAACsAAAAtgAAALQAAAC3AAAAtAAAAKwAAAC3AAAAtAAAALYAAACqAAAAtgAAALUAAACqAAAA4wAAAOQAAADlAAAA5QAAAOQAAACyAAAAsgAAAOQAAACzAAAAsQAAALMAAACvAAAAsAAAALMAAACxAAAAsQAAAK8AAACuAAAA5gAAAK4AAACtAAAA5gAAAK0AAACsAAAA5wAAAOYAAACsAAAAqwAAAOcAAACsAAAA5wAAAKsAAADoAAAAqwAAAKoAAADoAAAAqAAAAOkAAADqAAAApwAAAOkAAACoAAAAqAAAAOoAAACpAAAAqQAAAOoAAADrAAAAnwAAAKkAAADrAAAAnwAAAOsAAACmAAAAnwAAAKYAAACeAAAApQAAAJ4AAACmAAAAngAAAKUAAADsAAAApQAAAKQAAADsAAAAowAAAOwAAACkAAAA7AAAAKMAAADtAAAAowAAAKIAAADtAAAAoQAAAO0AAACiAAAA7QAAAKEAAADuAAAAoQAAAKAAAADuAAAAqQAAAJwAAACnAAAAnAAAAKkAAACdAAAAnQAAAKkAAACfAAAAnwAAAJ4AAACbAAAAngAAAOwAAACZAAAAmQAAAOwAAADvAAAA7wAAAOwAAADtAAAA7wAAAO0AAADwAAAA8AAAAO0AAADuAAAA8AAAAO4AAADxAAAAkgAAAJQAAACdAAAAnQAAAJsAAACSAAAA8gAAAJIAAACbAAAAmgAAAPIAAACbAAAA8gAAAJoAAADzAAAAmgAAAJkAAADzAAAA8wAAAJkAAADvAAAA8wAAAO8AAACXAAAAmAAAAO8AAADwAAAAlwAAAO8AAACYAAAAmAAAAPAAAACVAAAAlgAAAPAAAADxAAAAlQAAAPAAAACWAAAAlgAAAPEAAACRAAAAkwAAAPQAAACUAAAA9AAAAJMAAAD1AAAAkwAAAJIAAAD1AAAA9QAAAJIAAADyAAAA9QAAAPIAAAD2AAAA9gAAAPIAAADzAAAA9gAAAPMAAACPAAAAjwAAAPMAAACXAAAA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EAAAABYAAAANAAAADQAAABYAAABcAQAAXAEAABYAAABYAQAAXAEAAFgBAABdAQAAXQEAAFgBAABZAQAAXQEAAFkBAABeAQAAXgEAAFkBAABaAQAAXgEAAFoBAAAMAAAAXwEAAFsBAAAPAAAAXwEAAA8AAABgAQAADgAAAGABAAAPAAAAYAEAAA4AAABhAQAADgAAAA0AAABhAQAAYQEAAA0AAABcAQAAYQEAAFwBAAALAAAACwAAAFwBAABdAQAACwAAAF0BAAAJAAAAXQEAAF4BAAAJAAAACQAAAF4BAAAHAAAAXgEAAAwAAAAHAAAAXwEAAGABAABiAQAAYgEAAGABAABjAQAAYwEAAGABAABhAQAAYwEAAGEBAABkAQAAZAEAAGEBAAALAAAAZAEAAAsAAAAEAAAACgAAAAQAAAALAAAABAAAAAoAAAACAAAACgAAAAkAAAACAAAACAAAAAIAAAAJAAAAAAAAAAgAAAAHAAAAAgAAAAgAAAAAAAAABgAAAAAAAAAHAAAAAAAAAAYAAABlAQAABgAAAAUAAABlAQAAZgEAAGIBAABjAQAAZgEAAGMBAABnAQAAZwEAAGMBAABkAQAAZwEAAGQBAABoAQAAaAEAAGQBAAAEAAAAaAEAAAQAAABpAQAAAwAAAGkBAAAEAAAAaQEAAAMAAABqAQAAAwAAAAIAAABqAQAAAQAAAGoBAAACAAAAagEAAAEAAABrAQAAAQAAAAAAAABrAQAAAAAAAGUBAABrAQAAawEAAGUBAABsAQAA",
+      "byteLength": 6888
+    },
+    {
+      "name": "POSITION",
+      "uri": "data:application/octet-stream;base64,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",
+      "byteLength": 4380
+    },
+    {
+      "name": "NORMAL",
+      "uri": "data:application/octet-stream;base64,5nI5P+jz+T7o8/m+5nI5PxwOBz+Iw+G+NptNPyQSCT8kEom+LpdLPzQaDT/o83m+VqtVPzQaDT8AAAAAvl4vP6jTaT6+Xi+/xmIxPwQCgT62Wi2/NptNPyQSiT4kEgm/NptNP0QikT4UCgW/oM9nP2QymT5kMpm+oM9nP3Q6nT5UKpW+yONxP4RCoT4AAAAA1mo1PwAAAADWajW/yONxPwAAAACEQqE+yONxPwCDwTykUqk+VqtVPwAAAAA0Gg0/oM9nP2Qymb5kMpk+oM9nPwQCgb7EYrE+NptNPyQSib4kEgk/JpNJP2izWb5MJhM/vl4vP6jTab6+Xi8/oM9nP3Q6nb5UKpU+yONxP4ZCob4AAAAANptNPyQSCb8kEok+Pp9PP9jr9b6kUqk+5nI5P+jz+b7o8/k+LpdLPzQaDb/o83k+VqtVPzQaDb8AAAAAjUYjv4xGIz9os9k+ZTIZv5ZKJT/I4/E+6PP5vuZyOT/o8/k+qNNpPr5eLz++Xi8/SKNRPtZqNT+2Wi0/AAAAANZqNT/WajU/vl4vv75eLz+o02k+tlotv8ZiMT8EAoE+JBIJvzabTT8kEok+JBKJvjabTT8kEgk/ZDKZvqDPZz9kMpk+NBoNv1arVT8AAAAAAAAAAMjjcT+EQqE+AAKBvNDncz9kMpk+AAAAAAAAgD8AAAAAZDKZPqDPZz9kMpk+hEKhPtDncz8AAAAApFKpPsjjcT8Ag8E8NBoNP1arVT8AAAAARCIRP0ajUT8Ag8E81mo1P9ZqNT8AAAAAAAIBvAAAgD8AAgG8hkKhvtDncz8AAAAAAAAAAMjjcT+GQqG+AAKBPNDncz9kMpm+ZDKZPqDPZz9kMpm+xGKxPqDPZz8EAoG+JBIJPzabTT8kEom+vl4vP75eLz+o02m+LBYLP+ZyOT9Wq9W+jEYjP4xGIz9ms9m+6PP5PuZyOT/o8/m+aLPZPoxGIz+NRiO/jEYjP2iz2T6MRiM/ZDIZP8jj8T6WSiU/6PP5Pujz+T7mcjk/qNNpPr5eLz++Xi8/JBKJPiQSCT82m00/qNNpvr5eLz++Xi8/SKNRvrZaLT/WajU/AAAAANZqNT/WajU/ZrPZvoxGIz+MRiM/JBKJviQSCT82m00/TCYTv0wmEz9MJhM/JBIJvyQSCT+eTic/vl4vP6jTaT6+Xi8/pFKpPtjr9T4+n08/JBIJPyQSiT42m00/FAoFP0QikT42m00/ZDKZPmQymT6gz2c/AAAAAIRCoT7I43E/AAKBPGQymT7Q53M/AAAAAAAAAAAAAIA/ZDKZvmQymT6gz2c/hkKhvgAAAADQ53M/NBoNPwAAAABWq1U/vl4vP6jTab6+Xi8/1mo1PwAAAADWajU/AAIBPAACAbwAAIA/hEKhPgAAAADQ53M/vl4vv6jTab6+Xi8/tlotvwQCgb7GYjE/JBIJvyQSib42m00/6PP5vujz+b7mcjk/LBYLv1ar1b7mcjk/jUYjv2az2b6MRiM/TCYTP0wmE79MJhM/JBIJPyQSCb+eTic/aLPZPo1GI7+MRiM/BIPBPnU6Hb/GYjE/qNNpPr5eL7++Xi8/SKNRPrZaLb/WajU/AAAAANZqNb/WajU/JBKJviQSCb82m00/6PN5vjQaDb8ul0s/AAAAADQaDb9Wq1U/iMPhvhwOB7/mcjk/ZrPZvo1GI7+MRiM/vl4vv6jTaT6+Xi8/xmIxvwQCgT62Wi0/NptNvyQSiT4kEgk/NptNvyQSCT8kEok+n89nv2QymT5kMpk+1mo1vwAAAADWajU/yONxv4RCoT4AAAAA0Odzv2QymT4AAoE8AACAvwAAAAAAAAAAAACAvwACATwAAgG80OdzvwAAAACGQqG+V6tVvwAAAAA0Gg2/RqNRvwCDwTxEIhG/1mo1vwAAAADWajW/AACAvwACAbwAAgE80OdzvwAAAACEQqE+yONxv4ZCob4AAAAA0Odzv2Qymb4AAoG8n89nv2Qymb5kMpm+NptNvyQSib4kEgm/NptNv0Qikb4UCgW/5nI5v+jz+b7o8/m+vl4vv6jTab6+Xi+/jUYjv2az2b6NRiO/5nI5vxwOB7+Iw+G+NptNvyQSCb8kEom+jUYjv41GI79ms9m+XS4Xv65WK7+Yy+W+ZTIZv5VKJb/I4/G+6PP5vuZyOb/o8/m+jUYjv41GI79ms9m+SKNRPtZqNb+2Wi2/AAAAANZqNb/WajW/qNNpPr5eL7++Xi+/vl4vv75eL7+o02m+ZDKZvp/PZ79kMpm+AAAAAFerVb80Gg2/AAAAAMjjcb+GQqG+rlYrv85mM7/I43G+1mo1v9ZqNb8AAAAANBoNP1erVb8AAAAARCIRP0ajUb8Ag8G81mo1P9ZqNb8AAAAANBoNv1erVb8AAAAARCIRv0ajUb8Ag8E8hkKhvsjjcb8AAAAAplKpvsjjcb8Ag8E8AAAAAMjjcb+EQqE+AIPBPNDnc79kMpk+ZDKZPp/PZ79kMpk+vl4vP75eL7+o02k+JBIJPzabTb8kEok+AAAAAFerVb80Gg0/JBKJPjabTb8kEgk/TCYTv0wmE79MJhM/JBIJv51OJ78kEgk/ZrPZvo1GI7+MRiM/BoPBvsZiMb90Oh0/qNNpvr5eL7++Xi8/SKNRvtZqNb+2Wi0/AAAAANZqNb/WajU/jEYjP41GI79os9k+ZDIZP5VKJb/I4/E+6PP5PuZyOb/o8/k+jUYjv2iz2T6NRiO/ZTIZv8jj8T6VSiW/6PP5vujz+T7mcjm/JBKJviQSCT82m02/AAAAANZqNT/WajW/AAAAADQaDT9Xq1W/qNNpPr5eLz++Xi+/SKNRPrZaLT/WajW/aLPZPoxGIz+NRiO/JBKJPiQSCT82m02/LBYLv1ir1T7mcjm/vl4vv6jTaT6+Xi+/tlotvwQCgT7GYjG/JBIJvyQSiT42m02/plKpvtjr9T4+n0+/FAoFv0QikT42m02/ZDKZvmQymT6fz2e/AIPBvCQSCT9fr1e/VCqVvnQ6nT6fz2e/AAAAAIRCoT7I43G/1mo1vwAAAADWajW/NBoNvwAAAABXq1W/AAAAAAAAAAAAAIC/AAIBPAACATwAAIC/hEKhPgAAAADQ53O/pFKpPgCDwTzI43G/NBoNPwAAAABXq1W/RCIRPwCDwTxGo1G/1mo1PwAAAADWajW/ZDKZPmQymb6fz2e/xGKxPgQCgb6fz2e/JBIJPyQSib42m02/6PP5Pujz+b7mcjm/LBYLP1ar1b7mcjm/jEYjP2az2b6NRiO/ZrPZvo1GI7+NRiO/BoPBvnU6Hb/GYjG/qNNpvr5eL7++Xi+/AAAAADQaDb9Xq1W/AAAAANZqNb/WajW/aLPZPo1GI7+NRiO/TCYTP0wmE79MJhO/qNNpPr5eL7++Xi+/JBKJPiQSCb82m02/JBKJviQSCb82m02/6PP5vujz+b7mcjm/TCYTv0wmE79MJhO/jUYjv2az2b6NRiO/vl4vP6jTab6+Xi+/AAAAAIZCob7I43G/ZDKZvmQymb6fz2e/JBIJvyQSib42m02/vl4vv6jTab6+Xi+/hkKhvgAAAADI43G/vl4vP6jTaT6+Xi+/JBIJPyQSiT42m02/ZDKZPmQymT6fz2e/jEYjP2iz2T6NRiO/6PP5Pujz+T7mcjm/TCYTP0wmEz9MJhO/qNNpvr5eLz++Xi+/ZrPZvoxGIz+NRiO/TCYTv0wmEz9MJhO/TCYTP0wmE79MJhM/aLPZPo1GI7+MRiM/qNNpPr5eL7++Xi8/JBKJvjabTb8kEgk/6PP5vuZyOb/o8/k+jUYjv41GI79os9k+ZDKZvp/PZ79kMpk+JBIJvzabTb8kEok+vl4vv75eL7+o02k+hEKhPsjjcb8AAAAAAAAAAAAAgL8AAAAAvl4vP75eL7+o02m+JBIJPzabTb8kEom+ZDKZPp/PZ79kMpm+JBIJvzabTb8kEom+jEYjP41GI79ms9m+6PP5PuZyOb/o8/m+JBKJPjabTb8kEgm/JBKJvjabTb8kEgm/TCYTP0wmE79MJhO/aLPZPo1GI7+NRiO/qNNpvr5eL7++Xi+/ZrPZvo1GI7+NRiO/TCYTv0wmE79MJhO/TCYTv0wmE79MJhO/vl4vv75eL7+o02m+1mo1v9ZqNb8AAAAAV6tVvzQaDb8AAAAAvl4vv75eL7+o02k+NptNvyQSCb8kEok+jUYjv41GI79os9k+5nI5v+jz+b7o8/k+TCYTv0wmE79MJhM/jUYjv2az2b6MRiM/n89nv2Qymb5kMpk+NptNvyQSib4kEgk/vl4vv6jTab6+Xi8/vl4vv6jTab6+Xi8/V6tVvwAAAAA0Gg0/vl4vv6jTaT6+Xi+/NptNvyQSiT4kEgm/n89nv2QymT5kMpm+jUYjv2iz2T6NRiO/5nI5v+jz+T7o8/m+NptNvyQSCT8kEom+V6tVvzQaDT8AAAAA5nI5v+jz+T7o8/k+jUYjv2iz2T6MRiM/TCYTv0wmEz9MJhO/jUYjv4xGIz9ms9m+vl4vv75eLz+o02m+1mo1v9ZqNT8AAAAAvl4vv75eLz+o02k+jUYjv4xGIz9os9k+TCYTv0wmEz9MJhM/TCYTv0wmE79MJhM/qNNpvr5eL7++Xi8/JBKJPiQSCb82m00/6PP5Pujz+b7mcjk/jEYjP2az2b6MRiM/ZDKZvmQymb6gz2c/AAAAAIZCob7I43E/ZDKZPmQymb6gz2c/JBIJPyQSib42m00/1mo1vwAAAADWajU/NBoNvwAAAABWq1U/vl4vv6jTaT6+Xi8/JBIJvyQSiT42m00/jUYjv2iz2T6MRiM/6PP5vujz+T7mcjk/AAAAADQaDT9Wq1U/aLPZPoxGIz+MRiM/TCYTP0wmEz9MJhM/TCYTP0wmEz9MJhO/qNNpPr5eLz++Xi+/JBKJPjabTT8kEgm/AAAAANZqNT/WajW/AAAAAFarVT80Gg2/qNNpvr5eLz++Xi+/JBKJvjabTT8kEgm/ZrPZvoxGIz+NRiO/6PP5vuZyOT/o8/m+TCYTv0wmEz9MJhO/jUYjv4xGIz9ms9m+ZDKZvqDPZz9kMpm+JBIJvzabTT8kEom+vl4vv75eLz+o02m+1mo1v9ZqNT8AAAAAvl4vP75eLz+o02k+JBIJPzabTT8kEok+jEYjP4xGIz9os9k+6PP5PuZyOT/o8/k+JBKJPjabTT8kEgk/AAAAAFarVT80Gg0/TCYTP0wmEz9MJhM/aLPZPoxGIz+MRiM/qNNpvr5eLz++Xi8/ZrPZvoxGIz+MRiM/TCYTv0wmEz9MJhM/jEYjP41GI79os9k+jEYjP2az2b6MRiM/TCYTP0wmE79MJhM/jEYjP41GI79os9k+vl4vP75eL7+o02k+1mo1P9ZqNb8AAAAAvl4vP75eL7+o02m+NptNPyQSCb8kEom+jEYjP41GI79ms9m+5nI5P+jz+b7o8/m+TCYTP0wmE79MJhO/jEYjP2az2b6NRiO/oM9nP2Qymb5kMpm+NptNPyQSib4kEgm/vl4vP6jTab6+Xi+/1mo1PwAAAADWajU/AACAPwAAAAAAAAAAyONxPwAAAACGQqG+VqtVPwAAAAA0Gg2/vl4vP6jTaT6+Xi8/NptNPyQSiT4kEgk/oM9nP2QymT5kMpk+jEYjP2iz2T6MRiM/5nI5P+jz+T7o8/k+NptNPyQSCT8kEok+jEYjP2iz2T6NRiO/TCYTP0wmEz9MJhM/jEYjP4xGIz9os9k+vl4vP75eLz+o02k+1mo1P9ZqNT8AAAAAvl4vP75eLz+o02m+jEYjP4xGIz9ms9m+TCYTP0wmEz9MJhO/",
+      "byteLength": 4380
+    },
+    {
+      "name": "TEXCOORD_0",
+      "uri": "data:application/octet-stream;base64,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",
+      "byteLength": 2920
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP+qVQD/qlUA/6pVAP8=",
+      "byteLength": 1460
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/Z2L+/2di/v9nYv7/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz//+I8///iPP//4jz/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/Dqtq/w6rav8Oq2r/",
+      "byteLength": 96
+    },
+    {
+      "name": "INDEX",
+      "uri": "data:application/octet-stream;base64,AAAAAAEAAAACAAAAAQAAAAMAAAACAAAAAQAAAAQAAAADAAAABAAAAAUAAAADAAAABAAAAAYAAAAFAAAABgAAAAcAAAAFAAAACAAAAAkAAAAKAAAACQAAAAsAAAAKAAAACQAAAAwAAAALAAAADAAAAA0AAAALAAAADAAAAA4AAAANAAAADgAAAA8AAAANAAAADgAAABAAAAAPAAAAEAAAABEAAAAPAAAAEAAAABIAAAARAAAAEgAAABMAAAARAAAAEgAAABQAAAATAAAAFAAAABUAAAATAAAAFgAAABcAAAAYAAAAFwAAABkAAAAYAAAAGgAAABYAAAAbAAAAFgAAABgAAAAbAAAAHAAAABoAAAAdAAAAGgAAABsAAAAdAAAAHgAAABwAAAAfAAAAHAAAAB0AAAAfAAAAIAAAAB4AAAAhAAAAHgAAAB8AAAAhAAAAIgAAACAAAAAjAAAAIAAAACEAAAAjAAAAJAAAACUAAAAmAAAAJQAAACcAAAAmAAAAJQAAACgAAAAnAAAAKAAAACkAAAAnAAAAKAAAACoAAAApAAAAKgAAACsAAAApAAAAKgAAACwAAAArAAAALAAAAC0AAAArAAAALAAAAC4AAAAtAAAALgAAAC8AAAAtAAAALgAAADAAAAAvAAAAMAAAADEAAAAvAAAAMgAAADMAAAA0AAAAMwAAADUAAAA0AAAAMwAAADYAAAA1AAAANgAAADcAAAA1AAAANgAAAAAAAAA3AAAAAAAAAAIAAAA3AAAAOAAAADkAAAA6AAAAOQAAADsAAAA6AAAAOwAAADwAAAA6AAAAPAAAAD0AAAA6AAAAPQAAAD4AAAA6AAAAPgAAAD8AAAA6AAAAPwAAAEAAAAA6AAAAQAAAAEEAAAA6AAAAQQAAAEIAAAA6AAAAQgAAAEMAAAA6AAAAQwAAAEQAAAA6AAAARAAAAEUAAAA6AAAARQAAAEYAAAA6AAAARgAAAEcAAAA6AAAARwAAAEgAAAA6AAAASAAAAEkAAAA6AAAASQAAAEoAAAA6AAAASgAAAEsAAAA6AAAASwAAAEwAAAA6AAAATAAAAE0AAAA6AAAATQAAAE4AAAA6AAAATgAAAE8AAAA6AAAAUAAAAFEAAABSAAAAUQAAAFMAAABSAAAAUwAAAFQAAABSAAAAVAAAAFUAAABSAAAAVQAAAFYAAABSAAAAVgAAAFcAAABSAAAAVwAAAFgAAABSAAAAWAAAAFkAAABSAAAAWQAAAFoAAABSAAAAWgAAAFsAAABSAAAAWwAAAFwAAABSAAAAXAAAAF0AAABSAAAAXQAAAF4AAABSAAAAXgAAAF8AAABSAAAAXwAAAGAAAABSAAAAYAAAAGEAAABSAAAAYQAAAGIAAABSAAAAYgAAAGMAAABSAAAAYwAAAGQAAABSAAAAZAAAAGUAAABSAAAAZQAAAGYAAABSAAAAZgAAAGcAAABSAAAA",
+      "byteLength": 1104
+    },
+    {
+      "name": "POSITION",
+      "uri": "data:application/octet-stream;base64,wP//PgAAAAAgAAA/wP//PgDoIT493fI+wP//vgAAAAAgAAA/wP//vgDoIT493fI+wP//PgAAjj41AtU+wP//vgAAjj41AtU+AAAAPwAHtT6tA7U+AAAAvwAHtT6tA7U+AAAAPwAHtT6tA7U+wP//PgAB1T6kAY4+AAAAvwAHtT6tA7U+AAAAvwAB1T6kAY4+gP//PgDb8j4o7CE+wP//vgDb8j4o7CE+wP//PgAAAD8gAIC2wP//vgAAAD8gAIC2wP//PgDd8j4o6SG+wP//vgDd8j4o6SG+wP//PgAB1T4kAI6+wP//vgAB1T4kAI6+AAAAPwAFtT6tBLW+AAAAvwAFtT6tBLW+AAAAvwAAjj41AdW+AAAAvwAFtT6tBLW+wP//PgAAjj41AdW+AAAAPwAFtT6tBLW+wP//vgDoIT693PK+gP//PgDoIT693PK+wP//vgAAAADA//++wP//PgAAAADA//++wP//vgDoIb693PK+wP//PgDoIb693PK+wP//vgACjr61ANW+wP//PgACjr61ANW+AAAAvwADtb6tBrW+AAAAPwADtb6tBrW+AAAAPwADtb6tBrW+wP//PgAB1b4kAY6+AAAAvwADtb6tBrW+AAAAvwAB1b4kAY6+gP//PgDe8r4o5yG+wP//vgDe8r4o5yG+wP//PgAAAL8gAAA3wP//vgAAAL8gAAA3wP//PgDd8r4o6CE+wP//vgDd8r4o6CE+wP//PgAA1b4kAo4+wP//vgAA1b4kAo4+AAAAPwAFtb4tBrU+AAAAvwAFtb4tBrU+AAAAPwAFtb4tBrU+wP//PgABjr61AdU+AAAAvwAFtb4tBrU+AAAAvwABjr61AdU+gP//PgDqIb493fI+wP//vgDqIb493fI+wP//vgDoIT493fI+wP//vgAAjj41AtU+wP//vgAAAAAgAAA/AAAAvwAHtT6tA7U+AAAAvwAB1T6kAY4+wP//vgDb8j4o7CE+wP//vgAAAD8gAIC2wP//vgDd8j4o6SG+wP//vgAB1T4kAI6+AAAAvwAFtT6tBLW+AAAAvwAAjj41AdW+wP//vgDoIT693PK+wP//vgAAAADA//++wP//vgDoIb693PK+wP//vgACjr61ANW+AAAAvwADtb6tBrW+AAAAvwAB1b4kAY6+wP//vgDe8r4o5yG+wP//vgAAAL8gAAA3wP//vgDd8r4o6CE+wP//vgAA1b4kAo4+AAAAvwAFtb4tBrU+AAAAvwABjr61AdU+wP//vgDqIb493fI+wP//PgDd8j4o6SG+wP//PgAAAD8gAIC2wP//PgAB1T4kAI6+gP//PgDb8j4o7CE+wP//PgAB1T6kAY4+AAAAPwAHtT6tA7U+wP//PgAAjj41AtU+wP//PgDoIT493fI+wP//PgAAAAAgAAA/gP//PgDqIb493fI+wP//PgABjr61AdU+AAAAPwAFtb4tBrU+wP//PgAA1b4kAo4+wP//PgDd8r4o6CE+wP//PgAAAL8gAAA3gP//PgDe8r4o5yG+wP//PgAB1b4kAY6+AAAAPwADtb6tBrW+wP//PgACjr61ANW+wP//PgDoIb693PK+wP//PgAAAADA//++gP//PgDoIT693PK+wP//PgAAjj41AdW+AAAAPwAFtT6tBLW+",
+      "byteLength": 1248
+    },
+    {
+      "name": "NORMAL",
+      "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAIA/AAAAAIRCoT7I43E/AAAAAAAAAAAAAIA/AAAAAIRCoT7I43E/AAAAADQaDT9Wq1U/AAAAADQaDT9Wq1U/AAAAANZqNT/WajU/AAAAANZqNT/WajU/AAAAANZqNT/WajU/AAAAAFarVT80Gg0/AAAAANZqNT/WajU/AAAAAFarVT80Gg0/AAAAAMjjcT+EQqE+AAAAAMjjcT+EQqE+AAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAMjjcT+GQqG+AAAAAMjjcT+GQqG+AAAAAFarVT80Gg2/AAAAAFarVT80Gg2/AAAAANZqNT/WajW/AAAAANZqNT/WajW/AAAAADQaDT9Xq1W/AAAAANZqNT/WajW/AAAAADQaDT9Xq1W/AAAAANZqNT/WajW/AAAAAIRCoT7I43G/AAAAAIRCoT7I43G/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAIZCob7I43G/AAAAAIZCob7I43G/AAAAADQaDb9Xq1W/AAAAADQaDb9Xq1W/AAAAANZqNb/WajW/AAAAANZqNb/WajW/AAAAANZqNb/WajW/AAAAAFerVb80Gg2/AAAAANZqNb/WajW/AAAAAFerVb80Gg2/AAAAAMjjcb+GQqG+AAAAAMjjcb+GQqG+AAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAMjjcb+EQqE+AAAAAMjjcb+EQqE+AAAAAFerVb80Gg0/AAAAAFerVb80Gg0/AAAAANZqNb/WajU/AAAAANZqNb/WajU/AAAAANZqNb/WajU/AAAAADQaDb9Wq1U/AAAAANZqNb/WajU/AAAAADQaDb9Wq1U/AAAAAIZCob7I43E/AAAAAIZCob7I43E/AACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAA",
+      "byteLength": 1248
+    },
+    {
+      "name": "TEXCOORD_0",
+      "uri": "data:application/octet-stream;base64,AACAPwAAAIAAAIA/AOihvgAAgL8AAACAAACAvwDoob4AAIA/AAAOvwAAgL8AAA6/IACAPwAHNb8gAIC/AAc1vyAAgL+AAzW/AACAv4ABDr8gAIA/gAM1vyAAgD+AAQ6/wP9/vwDsob4AAIA/AOyhvgAAgL8AAAA3AACAPwAAADcAAIC/AOmhPgAAgD8A6aE+AACAvwAADj8AAIA/AAAOPyAAgL+ABDU/IACAP4AENT8gAIA/AAAOvyAAgD8ABTW/AACAvwAADr8gAIC/AAU1vwAAgD8A6KG+wP9/vwDoob4AAIA/AAAAgAAAgL8AAACAAACAPwDooT4AAIC/AOihPgAAgD8AAg4/AACAvwACDj8gAIA/AAM1PyAAgL8AAzU/IACAP4AGNT8AAIA/AAEOPyAAgL+ABjU/IACAvwABDj/A/38/AOehPgAAgL8A56E+AACAPwAAgLcAAIC/AACAtwAAgD8A6KG+AACAvwDoob4AAIA/AAIOvwAAgL8AAg6/IACAPwAGNb8gAIC/AAY1vyAAgD8ABTU/AACAPwABDj8gAIC/AAU1PyAAgL8AAQ4/wP9/PwDqoT4AAIC/AOqhPgDdcj8A6KG+AAJVPwAADr8AAIA/AAAAgIADNT8ABzW/gAEOPwABVb8A7KE+ANtyvwAAALcAAIC/AOmhvgDdcr8AAA6/AAFVv4AENb8ABTW/AAFVvwAADr+A3HK/AOihvoD/f78AAACAgNxyvwDooT6AAFW/AAIOP4AGNb8AAzU/AAEOvwABVT8A56G+AN5yPwAAgDcAAIA/AOihPgDdcj8AAg4/AABVPwAGNT8ABTU/gAFVPwABDj8A3XI/AOqhPgDpoT4A3XK/AAAANwAAgL8AAA4/AAFVvwDsob4A23K/gAEOvwABVb+AAzW/AAc1vwACVb8AAA6/AN1yvwDoob4AAIC/AAAAgADdcr8A6qE+gAFVvwABDj8ABjW/AAU1PwACDr8AAFU/AOihvgDdcj8AAIC3AACAPwDnoT4A3nI/AAEOPwABVT+ABjU/AAM1P4AAVT8AAg4/gNxyPwDooT6A/38/AAAAgIDccj8A6KG+AAFVPwAADr+ABDU/AAU1vw==",
+      "byteLength": 832
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P8=",
+      "byteLength": 416
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,YiXR/2Il0f9iJdH/YiXR/2Il0f9iJdH/YiXR/2Il0f9iJdH/YiXR/2Il0f9iJdH/YiXR/2Il0f9iJdH/YiXR/2Il0f9iJdH/YiXR/2Il0f9iJdH/YiXR/2Il0f9iJdH/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz//5jc//+Y3P//mNz/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,Xr/a/16/2v9ev9r/Xr/a/16/2v9ev9r/Xr/a/16/2v9ev9r/Xr/a/16/2v9ev9r/Xr/a/16/2v9ev9r/Xr/a/16/2v9ev9r/Xr/a/16/2v9ev9r/Xr/a/16/2v9ev9r/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,Wlpa/1paWv9aWlr/Wlpa/1paWv9aWlr/Wlpa/1paWv9aWlr/Wlpa/1paWv9aWlr/Wlpa/1paWv9aWlr/Wlpa/1paWv9aWlr/Wlpa/1paWv9aWlr/Wlpa/1paWv9aWlr/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,s7f//7O3//+zt///s7f//7O3//+zt///s7f//7O3//+zt///s7f//7O3//+zt///s7f//7O3//+zt///s7f//7O3//+zt///s7f//7O3//+zt///s7f//7O3//+zt///",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//Tvz//078//9O/P//",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/3A4//9wOP//cDj//3A4//9wOP//cDj//3A4//9wOP//cDj//3A4//9wOP//cDj//3A4//9wOP//cDj//3A4//9wOP//cDj//3A4//9wOP//cDj//3A4//9wOP//cDj/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP//3JD//9yQ///ckP/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/MhxT/zIcU/8yHFP/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//0H7//9B+///Qfv//",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,/1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL//1JC//9SQv//UkL/",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,R0nU/0dJ1P9HSdT/R0nU/0dJ1P9HSdT/R0nU/0dJ1P9HSdT/R0nU/0dJ1P9HSdT/R0nU/0dJ1P9HSdT/R0nU/0dJ1P9HSdT/R0nU/0dJ1P9HSdT/R0nU/0dJ1P9HSdT/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///fIP//3yD//98g///",
+      "byteLength": 1176
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/",
+      "byteLength": 96
+    },
+    {
+      "name": "COLOR_0",
+      "uri": "data:application/octet-stream;base64,2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/2oVB/9qFQf/ahUH/",
+      "byteLength": 1176
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Explosion",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 0,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 4
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 1,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 1,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "DecorMiddle",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 2,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 11
+          }
+        }
+      ]
+    },
+    {
+      "name": "DecorMiddle",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 3,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 12
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 4,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 13
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 4,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 14
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 5,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 15
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 6,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 16
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ring",
+      "primitives": [
+        {
+          "indices": 17,
+          "material": 0,
+          "attributes": {
+            "POSITION": 18,
+            "NORMAL": 19,
+            "TEXCOORD_0": 20,
+            "COLOR_0": 21
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 7,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 22
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 7,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 23
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 8,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 24
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 8,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 25
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 9,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 26
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 9,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 27
+          }
+        }
+      ]
+    },
+    {
+      "name": "Union",
+      "primitives": [
+        {
+          "indices": 28,
+          "material": 10,
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31,
+            "COLOR_0": 32
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 10,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 33
+          }
+        }
+      ]
+    },
+    {
+      "name": "Decor",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 11,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 34
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 10,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 35
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 12,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 36
+          }
+        }
+      ]
+    },
+    {
+      "name": "DecorMiddle",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 13,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 37
+          }
+        }
+      ]
+    },
+    {
+      "name": "Decor",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 14,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 38
+          }
+        }
+      ]
+    },
+    {
+      "name": "DecorMiddle",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 15,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 39
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 16,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 40
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 17,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 41
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 18,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 42
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 19,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 43
+          }
+        }
+      ]
+    },
+    {
+      "name": "Explosion",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 20,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 44
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 13,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 45
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 21,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 46
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 21,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 47
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 22,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 48
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 23,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 49
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projector",
+      "primitives": [
+        {
+          "indices": 6,
+          "material": 24,
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9,
+            "COLOR_0": 50
+          }
+        }
+      ]
+    },
+    {
+      "name": "Orb",
+      "primitives": [
+        {
+          "indices": 0,
+          "material": 24,
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3,
+            "COLOR_0": 51
+          }
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.666666687, 0.333333343, 0, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.380392164, 0.137254909, 1, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.266666681, 0.266666681, 0.266666681, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0, 0, 0, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.0431372561, 1, 0.392156869, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.423529416, 0.866666675, 1, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.431372553, 0.552941203, 1, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.403921574, 0.384313732, 0.996078432, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [1, 0.886274517, 0.235294119, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.0549019612, 0.670588255, 0.41568628, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [1, 0.596078455, 0.862745106, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.384313732, 0.145098045, 0.819607854, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.368627459, 0.749019623, 0.854901969, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.352941185, 0.352941185, 0.352941185, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.701960802, 0.717647076, 1, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.305882365, 0.988235295, 1, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [1, 0.43921569, 0.219607845, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [1, 0.447058827, 0.262745112, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.196078435, 0.109803922, 0.325490206, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.815686285, 0.494117647, 1, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [1, 0.321568638, 0.258823544, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.278431386, 0.286274523, 0.831372559, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.486274511, 0.513725519, 1, 1]
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.854901969, 0.521568656, 0.254901975, 1]
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "children": [ 1 ],
+      "name": "Virus",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"18928e07-06f9-f9a3-0929-e84a0000118c"}
+    },
+    {
+      "children": [ 2, 6 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"18928e07-06f9-f9a3-0929-e84a000011a6"}
+    },
+    {
+      "children": [ 3 ],
+      "name": "Explosion",
+      "translation": [-59.5082016, -0.375, 126.580559],
+      "scale": [0.5, 0.5, 0.5],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"68036805-eec5-beab-0965-5fea000010f8","Shape":"Block","Material":"plastic","Color":"(163, 162, 165)","Transparency":1,"Anchored":true}
+    },
+    {
+      "children": [ 4 ],
+      "name": "ScaleRemoval",
+      "scale": [2, 2, 2]
+    },
+    {
+      "children": [ 5 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"68036805-eec5-beab-0965-5fea000010f9"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"68036805-eec5-beab-0965-5fea000010fa","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 7 ],
+      "name": "Handle",
+      "translation": [6860.56104, 4.40484142, -350.018127],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017c5","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 8, 9 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ ],
+      "mesh": 1,
+      "name": "Orb",
+      "translation": [0, 0, -1.8500061],
+      "scale": [0.800000012, 0.800000012, 0.800000012],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017d6","Shape":"Ball","Material":"neon","Color":"(97, 35, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 10, 11, 12, 13, 14 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017c6"}
+    },
+    {
+      "children": [ ],
+      "mesh": 2,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017cb","Shape":"Block","Material":"neon","Color":"(97, 35, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017ca","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 2,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017c9","Shape":"Block","Material":"neon","Color":"(97, 35, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 2,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017c8","Shape":"Block","Material":"neon","Color":"(97, 35, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5ff1f12c-0a7c-b4da-095c-a31a000017c7","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 16 ],
+      "name": "Trap",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f608000086c9"}
+    },
+    {
+      "children": [ 17, 20 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f608000086e5"}
+    },
+    {
+      "children": [ 18 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [61.7099609, -9.44994831, -21.4548645],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f6080000a5c1","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 19 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f6080000a5c2"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f6080000a5c3","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 21 ],
+      "name": "Handle",
+      "translation": [6842.54346, 20.0048218, -337.225311],
+      "rotation": [0.5, 0.499999672, -0.5, 0.499999672],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f608000086fd","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 22, 23 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ ],
+      "mesh": 5,
+      "name": "Orb",
+      "translation": [0, 0, -2.23589706],
+      "rotation": [0, 0, 0, 0.999999642],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f6080000870e","Shape":"Ball","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 24, 25, 26, 27, 28 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f608000086fe"}
+    },
+    {
+      "children": [ ],
+      "mesh": 6,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f60800008703","Shape":"Block","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f60800008702","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 6,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f60800008701","Shape":"Block","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 6,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f60800008700","Shape":"Block","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3fcf9d24-53af-d76e-098a-f608000086ff","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 30 ],
+      "name": "Throttle",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005c94"}
+    },
+    {
+      "children": [ 31, 40, 44 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005cbb"}
+    },
+    {
+      "children": [ 32 ],
+      "name": "Handle",
+      "translation": [116.441849, -8.94069672e-08, -68.8404541],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d06","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 33, 39 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 34, 35, 36, 37, 38 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d0a"}
+    },
+    {
+      "children": [ ],
+      "mesh": 7,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d0f","Shape":"Block","Material":"neon","Color":"(108, 221, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 4.54747351e-13, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d0e","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 7,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d0d","Shape":"Block","Material":"neon","Color":"(108, 221, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 7,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d0c","Shape":"Block","Material":"neon","Color":"(108, 221, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d0b","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 8,
+      "name": "Orb",
+      "translation": [0, 0, -2.23590088],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005d07","Shape":"Ball","Material":"neon","Color":"(110, 141, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 41 ],
+      "mesh": 0,
+      "name": "FinalExplosion",
+      "translation": [127.966293, 4.58955765e-06, -76.9381714],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005ce3","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 42, 43 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b000015cf"}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000106811523],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005ce5","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "FinalExplosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b000015d3","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 45 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [127.966293, 4.58955765e-06, -53.9381714],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005cd3","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 46 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400005cd4"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b000015be","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 48 ],
+      "name": "Supernova Bombshell",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000001509"}
+    },
+    {
+      "children": [ 49, 58 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000001523"}
+    },
+    {
+      "children": [ 50 ],
+      "name": "Handle",
+      "translation": [6922.73438, -1.23590064, -528.697632],
+      "rotation": [0.5, 0.49999997, -0.5, 0.49999997],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b50","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 51, 52 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ ],
+      "mesh": 10,
+      "name": "Orb",
+      "translation": [0, 0, -2.2359004],
+      "rotation": [0, 0, 0, 0.99999994],
+      "scale": [1.57178891, 1.57178891, 1.57178891],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b61","Shape":"Ball","Material":"neon","Color":"(103, 98, 254)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 53, 54, 55, 56, 57 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b51"}
+    },
+    {
+      "children": [ ],
+      "mesh": 11,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987674],
+      "rotation": [0, 0, 0, 0.99999994],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b56","Shape":"Block","Material":"neon","Color":"(103, 98, 254)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993777],
+      "rotation": [0, 0, 0, 0.99999994],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b55","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 11,
+      "name": "Decor",
+      "translation": [0, -0.249511719, -6.10351562e-05],
+      "rotation": [0, 0, 0, 0.99999994],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b54","Shape":"Block","Material":"neon","Color":"(103, 98, 254)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 11,
+      "name": "Decor",
+      "translation": [0, 0.250488281, -6.10351562e-05],
+      "rotation": [0, 0, 0, 0.99999994],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b53","Shape":"Block","Material":"neon","Color":"(103, 98, 254)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "rotation": [0, 0, 0, 0.99999994],
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003b52","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 59 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [6891.11377, 0, -469.596558],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-57300000381f","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 60, 61, 62 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003820"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003825","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000122070312],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003823","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000122070312],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"2f15fc6e-cd41-0baf-0952-573000003821","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ 64 ],
+      "name": "Spreadshot",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800006399"}
+    },
+    {
+      "children": [ 65, 74 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063be"}
+    },
+    {
+      "children": [ 66 ],
+      "name": "Handle",
+      "translation": [-99.4217377, 354.195953, -241.05957],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063df","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 67, 73 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 68, 69, 70, 71, 72 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063e2"}
+    },
+    {
+      "children": [ ],
+      "mesh": 12,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063e7","Shape":"Block","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063e6","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 12,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063e5","Shape":"Block","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 12,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063e4","Shape":"Block","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063e3","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 13,
+      "name": "Orb",
+      "translation": [0, 0, -2.23590088],
+      "scale": [0.75, 0.75, 0.75],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063e0","Shape":"Ball","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 75 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [127.966293, 4.58955765e-06, -53.9381714],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000063cf","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 76 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b00001218"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b00001219","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 78 ],
+      "name": "Sepsis",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"1653ea08-08bb-e19f-096f-1b6800000cfd"}
+    },
+    {
+      "children": [ 79, 83 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d06"}
+    },
+    {
+      "children": [ 80 ],
+      "name": "Explosion",
+      "translation": [-59.5082016, -0.375, 126.580559],
+      "scale": [0.5, 0.5, 0.5],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d2b","Shape":"Block","Material":"plastic","Color":"(163, 162, 165)","Transparency":1,"Anchored":true}
+    },
+    {
+      "children": [ 81 ],
+      "name": "ScaleRemoval",
+      "scale": [2, 2, 2]
+    },
+    {
+      "children": [ 82 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d2c"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d2d","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 84 ],
+      "name": "Handle",
+      "translation": [6860.56104, 7.9548645, -350.018127],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d07","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 85, 86 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ ],
+      "mesh": 14,
+      "name": "Orb",
+      "translation": [0, 0, -1.8500061],
+      "scale": [0.800000012, 0.800000012, 0.800000012],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d18","Shape":"Ball","Material":"neon","Color":"(14, 171, 106)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 87, 88, 89, 90, 91 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d08"}
+    },
+    {
+      "children": [ ],
+      "mesh": 15,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d0d","Shape":"Block","Material":"neon","Color":"(14, 171, 106)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d0c","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 15,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d0b","Shape":"Block","Material":"neon","Color":"(14, 171, 106)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 15,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d0a","Shape":"Block","Material":"neon","Color":"(14, 171, 106)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"71ecae1c-c385-58d3-096f-e4ff00000d09","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 93 ],
+      "name": "Pellet",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f38000061f3"}
+    },
+    {
+      "children": [ 94, 103 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800006219"}
+    },
+    {
+      "children": [ 95 ],
+      "name": "Handle",
+      "translation": [-99.4217377, 354.195953, -241.05957],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f380000623a","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 96, 102 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 97, 98, 99, 100, 101 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f380000623d"}
+    },
+    {
+      "children": [ ],
+      "mesh": 12,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800006242","Shape":"Block","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800006241","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 12,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800006240","Shape":"Block","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 12,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f380000623f","Shape":"Block","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f380000623e","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 13,
+      "name": "Orb",
+      "translation": [0, 0, -2.23590088],
+      "scale": [0.75, 0.75, 0.75],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f380000623b","Shape":"Ball","Material":"neon","Color":"(255, 226, 60)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 104 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [127.966293, 4.58955765e-06, -53.9381714],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f380000622a","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 105 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f380000622b"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b00001204","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 107 ],
+      "name": "Mend",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"34649252-2492-4a2c-0955-c18c00000c9a"}
+    },
+    {
+      "children": [ 108, 117 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"34649252-2492-4a2c-0955-c18c00000cb7"}
+    },
+    {
+      "children": [ 109 ],
+      "name": "Handle",
+      "translation": [6842.54346, 20.0048218, -337.225311],
+      "rotation": [0.5, 0.499999672, -0.5, 0.499999672],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf00000129a","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 110, 111 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ ],
+      "mesh": 5,
+      "name": "Orb",
+      "translation": [0, 0, -2.23589706],
+      "rotation": [0, 0, 0, 0.999999642],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf0000012ab","Shape":"Ball","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 112, 113, 114, 115, 116 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf00000129b"}
+    },
+    {
+      "children": [ ],
+      "mesh": 6,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf0000012a0","Shape":"Block","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf00000129f","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 6,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf00000129e","Shape":"Block","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 6,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf00000129d","Shape":"Block","Material":"neon","Color":"(11, 255, 100)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "rotation": [0, 0, 0, 0.999999642],
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c60088b-199e-3ee2-0955-fbf00000129c","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 118 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [6897.39307, 4.50486374, -343.466949],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"34649252-2492-4a2c-0955-c18c00000d55","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 119 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"34649252-2492-4a2c-0955-c18c00000d56"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"34649252-2492-4a2c-0955-c18c00000d57","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 121 ],
+      "name": "Lobber",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f19"}
+    },
+    {
+      "children": [ 122, 125, 128 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f41"}
+    },
+    {
+      "children": [ 123 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f7c","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 124 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f7d"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5928d755-eb67-41f4-08cb-b0e40000204b","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 126 ],
+      "mesh": 0,
+      "name": "FinalExplosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f5c","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 127 ],
+      "name": "SubParts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f5d"}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000106811523],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f5e","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ 129 ],
+      "name": "Handle",
+      "translation": [103.000084, 54.5, 145.5],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f42","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 130, 137 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 131, 132, 133, 134, 135, 136 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f47"}
+    },
+    {
+      "children": [ ],
+      "mesh": 16,
+      "name": "Union",
+      "translation": [0.00137329102, -1.90734863e-05, 0],
+      "rotation": [-2.18556941e-08, 0, 0, 1],
+      "scale": [1.06669068, 0.304195732, 0.398205101],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f50","Material":"neon","Color":"(255, 152, 220)","Transparency":0,"Anchored":false,"UsePartColor":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 17,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f4c","Shape":"Block","Material":"neon","Color":"(255, 152, 220)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f4b","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 18,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f4a","Shape":"Block","Material":"rubber","Color":"(98, 37, 209)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 18,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f49","Shape":"Block","Material":"rubber","Color":"(98, 37, 209)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f48","Shape":"Block","Material":"sand","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 19,
+      "name": "Orb",
+      "translation": [0, 0, -1.8500061],
+      "scale": [0.800000012, 0.800000012, 0.800000012],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"47cafacb-8872-88d9-0812-7f3800005f43","Shape":"Ball","Material":"neon","Color":"(255, 152, 220)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 139 ],
+      "name": "Laser",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b41a"}
+    },
+    {
+      "children": [ 140, 143 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005ab4"}
+    },
+    {
+      "children": [ 141 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005add","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 142 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005ae2"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5928d755-eb67-41f4-08cb-b0e400002282","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 144 ],
+      "name": "Handle",
+      "translation": [74.4725647, 0.774995089, -136.291946],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005ab5","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 145, 151 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 146, 147, 148, 149, 150 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005aba"}
+    },
+    {
+      "children": [ ],
+      "mesh": 20,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005abf","Shape":"Block","Material":"neon","Color":"(94, 191, 218)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 21,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005abe","Shape":"Block","Material":"ceramictiles","Color":"(255, 255, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 22,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005abd","Shape":"Block","Material":"ceramictiles","Color":"(90, 90, 90)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 22,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005abc","Shape":"Block","Material":"ceramictiles","Color":"(90, 90, 90)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 23,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005abb","Shape":"Block","Material":"metal","Color":"(179, 183, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 24,
+      "name": "Orb",
+      "translation": [0, 0, -1.8500061],
+      "scale": [0.800000012, 0.800000012, 0.800000012],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"7f062afd-18b3-27f9-0810-365800005ab6","Shape":"Ball","Material":"neon","Color":"(78, 252, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 153 ],
+      "name": "Firecracker",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b661"}
+    },
+    {
+      "children": [ 154, 163 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c46"}
+    },
+    {
+      "children": [ 155 ],
+      "name": "Handle",
+      "translation": [-28.0899811, -699.327271, 413.693512],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c6a","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 156, 162 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 157, 158, 159, 160, 161 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c6e"}
+    },
+    {
+      "children": [ ],
+      "mesh": 25,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c73","Shape":"Block","Material":"neon","Color":"(255, 112, 56)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c72","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 25,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c71","Shape":"Block","Material":"neon","Color":"(255, 112, 56)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 25,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c70","Shape":"Block","Material":"neon","Color":"(255, 112, 56)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c6f","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 26,
+      "name": "Orb",
+      "translation": [0, 0, -2.23590088],
+      "scale": [0.899999976, 0.899999976, 0.899999976],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c6b","Shape":"Ball","Material":"neon","Color":"(255, 114, 67)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 164 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [127.966293, 4.58955765e-06, -53.9381714],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c47","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 165 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"546c4a09-76c4-b146-080f-d93b00005c48"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b0000118e","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 167 ],
+      "name": "Drift",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b6b5"}
+    },
+    {
+      "children": [ 168, 178 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d800006593"}
+    },
+    {
+      "children": [ 169 ],
+      "name": "Handle",
+      "translation": [-232.812592, -3335.61597, 1564.83691],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065af","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 170, 177 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 171, 172, 173, 174, 175, 176 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065b4"}
+    },
+    {
+      "children": [ ],
+      "mesh": 16,
+      "name": "Union",
+      "translation": [0.00134277344, 0, 0],
+      "rotation": [-2.18556941e-08, 0, 0, 1],
+      "scale": [1.06669068, 0.304195732, 0.398205101],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065bd","Material":"neon","Color":"(255, 152, 220)","Transparency":0,"Anchored":false,"UsePartColor":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 17,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065b9","Shape":"Block","Material":"neon","Color":"(255, 152, 220)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065b8","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 18,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065b7","Shape":"Block","Material":"neon","Color":"(98, 37, 209)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 18,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065b6","Shape":"Block","Material":"neon","Color":"(98, 37, 209)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065b5","Shape":"Block","Material":"sand","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 27,
+      "name": "Orb",
+      "translation": [0, 0, -1.8500061],
+      "scale": [0.800000012, 0.800000012, 0.800000012],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065b0","Shape":"Ball","Material":"neon","Color":"(50, 28, 83)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 179 ],
+      "mesh": 28,
+      "name": "Explosion",
+      "translation": [-461.457672, -3144.01001, 1175.72803],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d80000659f","Shape":"Ball","Material":"neon","Color":"(208, 126, 255)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 180 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"5c0f0990-62a8-37c3-080e-f2d8000065a3"}
+    },
+    {
+      "children": [ ],
+      "mesh": 28,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b00001657","Shape":"Ball","Material":"neon","Color":"(208, 126, 255)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 182 ],
+      "name": "Charge",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f400006690"}
+    },
+    {
+      "children": [ 183, 188 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066b5"}
+    },
+    {
+      "children": [ 184 ],
+      "name": "Explosion",
+      "scale": [0.5, 0.5, 0.5],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"2c6bf151-f6ef-ac0d-08c9-edd800001552","Shape":"Block","Material":"plastic","Color":"(163, 162, 165)","Transparency":1,"Anchored":true}
+    },
+    {
+      "children": [ 185 ],
+      "name": "ScaleRemoval",
+      "scale": [2, 2, 2]
+    },
+    {
+      "children": [ 186, 187 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"2c6bf151-f6ef-ac0d-08c9-edd800001553"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066dd","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [144.386078, 0.499991596, -238.997009],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066df","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ 189 ],
+      "name": "Handle",
+      "translation": [-167.731415, 87.1340332, 1489.25488],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066b6","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 190, 191 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ ],
+      "mesh": 29,
+      "name": "Orb",
+      "translation": [0, 0, -2.23590088],
+      "scale": [0.75, 0.75, 0.75],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"589b90c7-5c54-893e-0813-c7a700005b57","Shape":"Ball","Material":"neon","Color":"(255, 255, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 192, 193, 194, 195, 196 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066b9"}
+    },
+    {
+      "children": [ ],
+      "mesh": 21,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066be","Shape":"Block","Material":"neon","Color":"(255, 255, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066bd","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 21,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066bc","Shape":"Block","Material":"neon","Color":"(255, 255, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 21,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066bb","Shape":"Block","Material":"neon","Color":"(255, 255, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"3093debb-5e2a-231b-0812-98f4000066ba","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 198 ],
+      "name": "BombShell",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b508"}
+    },
+    {
+      "children": [ 199, 208 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b52a"}
+    },
+    {
+      "children": [ 200 ],
+      "name": "Handle",
+      "translation": [103.000084, 54.5, 155.5],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b55a","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 201, 207 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 202, 203, 204, 205, 206 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b55f"}
+    },
+    {
+      "children": [ ],
+      "mesh": 30,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b564","Shape":"Block","Material":"neon","Color":"(255, 82, 66)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b563","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 30,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b562","Shape":"Block","Material":"neon","Color":"(255, 82, 66)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 30,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b561","Shape":"Block","Material":"neon","Color":"(255, 82, 66)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b560","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 31,
+      "name": "Orb",
+      "translation": [0, 0, -2.23590088],
+      "scale": [1.57178891, 1.57178891, 1.57178891],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b55b","Shape":"Ball","Material":"neon","Color":"(255, 82, 66)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 209 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b52b","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 210, 211, 212 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b52c"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b00002225","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000106811523],
+      "rotation": [0.258819044, 0, 0, 0.965925813],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b53b","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000106811523],
+      "rotation": [0, 0, 0.173648193, 0.98480773],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b52d","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ 214 ],
+      "name": "Blitz",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b57e"}
+    },
+    {
+      "children": [ 215, 219 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b595"}
+    },
+    {
+      "children": [ 216 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"54d079a9-62e3-0900-080e-bceb00005d7a","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 217, 218 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"54d079a9-62e3-0900-080e-bceb00005d7b"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"0de2c381-a606-13e6-08cc-de7b0000110d","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000106811523],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"54d079a9-62e3-0900-080e-bceb00005d7c","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    },
+    {
+      "children": [ 220 ],
+      "name": "Handle",
+      "translation": [104.235977, 54.6749992, 155.5],
+      "rotation": [1.54543098e-08, 0.707106769, -1.54543098e-08, 0.707106769],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b596","Shape":"Block","Material":"neon","Color":"(71, 73, 212)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 221, 227 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 222, 223, 224, 225, 226 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b59b"}
+    },
+    {
+      "children": [ ],
+      "mesh": 32,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b5a0","Shape":"Block","Material":"neon","Color":"(71, 73, 212)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b59f","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 32,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b59e","Shape":"Block","Material":"neon","Color":"(71, 73, 212)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 32,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b59d","Shape":"Block","Material":"neon","Color":"(71, 73, 212)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b59c","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 33,
+      "name": "Orb",
+      "translation": [0, 0, -1.98590088],
+      "rotation": [-2.18556941e-08, 0, 0, 1],
+      "scale": [0.571788907, 0.571788907, 0.571788907],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b597","Shape":"Ball","Material":"neon","Color":"(124, 131, 255)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 229 ],
+      "name": "Blast",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3b4"}
+    },
+    {
+      "children": [ 230, 239 ],
+      "name": "Assets",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3d5"}
+    },
+    {
+      "children": [ 231 ],
+      "name": "Handle",
+      "translation": [74.4725647, 0.774995089, -136.291946],
+      "scale": [1.10000002, 0.350000024, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3f6","Shape":"Block","Material":"neon","Color":"(213, 115, 61)","Transparency":1,"Anchored":false}
+    },
+    {
+      "children": [ 232, 238 ],
+      "name": "ScaleRemoval",
+      "scale": [0.909090877, 2.85714269, 0.909090877]
+    },
+    {
+      "children": [ 233, 234, 235, 236, 237 ],
+      "name": "Glove",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3fb"}
+    },
+    {
+      "children": [ ],
+      "mesh": 34,
+      "name": "Projector",
+      "translation": [0, 0, -0.549987793],
+      "scale": [0.349999994, 0.349999994, 0.150000006],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b400","Shape":"Block","Material":"neon","Color":"(218, 133, 65)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 3,
+      "name": "DecorMiddle",
+      "translation": [0, 0, -0.524993896],
+      "scale": [0.549999952, 0.5, 0.0999999493],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3ff","Shape":"Block","Material":"ceramictiles","Color":"(68, 68, 68)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 22,
+      "name": "Decor",
+      "translation": [0, -0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3fe","Shape":"Block","Material":"ceramictiles","Color":"(90, 90, 90)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 22,
+      "name": "Decor",
+      "translation": [0, 0.25, 0],
+      "scale": [1.10000002, 0.100000001, 1.10000002],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3fd","Shape":"Block","Material":"ceramictiles","Color":"(90, 90, 90)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 4,
+      "name": "DecorMiddle",
+      "scale": [1.04999995, 0.5, 1.04999995],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3fc","Shape":"Block","Material":"metal","Color":"(0, 0, 0)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ ],
+      "mesh": 35,
+      "name": "Orb",
+      "translation": [0, 0, -1.8500061],
+      "scale": [0.800000012, 0.800000012, 0.800000012],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3f7","Shape":"Ball","Material":"neon","Color":"(218, 133, 65)","Transparency":0,"Anchored":false}
+    },
+    {
+      "children": [ 240 ],
+      "mesh": 0,
+      "name": "Explosion",
+      "translation": [144.386078, 0.5, -238.996902],
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3d6","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ 241, 242 ],
+      "name": "Parts",
+      "extras": {"RobloxInstanceType":"Folder","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3d7"}
+    },
+    {
+      "children": [ ],
+      "mesh": 0,
+      "name": "Explosion",
+      "extras": {"RobloxInstanceType":"Part","RobloxUniqueId":"5928d755-eb67-41f4-08cb-b0e400001a5e","Shape":"Ball","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true}
+    },
+    {
+      "children": [ ],
+      "mesh": 9,
+      "name": "Ring",
+      "translation": [0, -8.40425491e-06, -0.000106811523],
+      "scale": [1, 0.999982834, 0.999740601],
+      "extras": {"RobloxInstanceType":"UnionOperation","RobloxUniqueId":"09098b5b-6736-1402-07ec-a9c80000b3d8","Material":"neon","Color":"(170, 85, 0)","Transparency":0,"Anchored":true,"UsePartColor":true}
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [ 228, 213, 197, 181, 166, 152, 138, 120, 106, 92, 77, 63, 47, 29, 15, 0 ]
+    }
+  ]
+}
+

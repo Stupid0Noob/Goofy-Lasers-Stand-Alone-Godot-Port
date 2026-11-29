@@ -1,7 +1,7 @@
 extends PlayerState
 
 func enter(previous_state_path: String, data := {}) -> void:
-	pass
+	player.animation_player.play("falling")
 
 func exit() -> void:
 	pass
@@ -19,9 +19,6 @@ func physics_update(delta: float) -> void:
 	player.velocity = player.velocity.move_toward(move_direction * player.speed, player.acceleration * delta)
 	player.velocity.y = velocity_y - 98 * delta
 	player.move_and_slide()
-
-	if player.velocity.y < -10.0:
-		player.animation_player.play("falling")
 
 	if player.is_on_floor():
 		if input_direction:
