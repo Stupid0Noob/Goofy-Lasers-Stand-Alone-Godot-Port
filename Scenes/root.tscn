@@ -25,6 +25,9 @@ glow_intensity = 0.25
 volumetric_fog_enabled = true
 volumetric_fog_density = 0.001
 volumetric_fog_emission = Color(0.6387527, 0.75818515, 1, 1)
+adjustment_enabled = true
+adjustment_contrast = 0.75
+adjustment_saturation = 2.0
 
 [sub_resource type="BoxMesh" id="BoxMesh_8pvmw"]
 size = Vector3(8.200195, 0.32373047, 8.23645)
@@ -39,25 +42,75 @@ emission_energy_multiplier = 16.0
 uv1_scale = Vector3(5, 5, 5)
 uv2_scale = Vector3(0, 0, 0)
 
+[sub_resource type="Curve" id="Curve_8pvmw"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, 360), 0.0, 0.0, 0, 0, Vector2(1, -360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_uqoj6"]
+curve = SubResource("Curve_8pvmw")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_n8ag8"]
+emission_shape = 1
+emission_sphere_radius = 1.0
+angle_curve = SubResource("CurveTexture_uqoj6")
+use_rotation_3d = true
+rotation_3d_min = Vector3(-90, -90, 0)
+rotation_3d_max = Vector3(90, 90, 0)
+direction = Vector3(0, 0, 0)
+spread = 10.0
+initial_velocity_max = 30.0
+use_rotation_velocity_3d = true
+rotation_velocity_3d_min = Vector3(-90, -90, 0)
+rotation_velocity_3d_max = Vector3(90, 90, 0)
+collision_mode = 1
+collision_friction = 0.5
+collision_bounce = 1.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_fwlan"]
+size = Vector3(2.09, 2.26, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8pvmw"]
+height = 0.75
+
 [node name="Root" type="Node3D" unique_id=1862688916]
 
 [node name="Lighting" type="WorldEnvironment" parent="." unique_id=1541287240]
 environment = SubResource("Environment_8pvmw")
 
 [node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=1933834857]
+transform = Transform3D(0.7071068, -0.1883496, 0.6815602, 0, 0.96387184, 0.26636654, -0.7071068, -0.1883496, 0.6815602, 0, 0, 0)
+light_color = Color(1.353, 0.96978915, 0.66569805, 1)
+shadow_enabled = true
+shadow_opacity = 0.65
+shadow_blur = 10.0
+sky_mode = 2
+
+[node name="BlackHole" type="DirectionalLight3D" parent="Lighting" unique_id=987678086]
+transform = Transform3D(-0.7071067, 0.14474097, -0.6921345, 7.450581e-09, 0.9788261, 0.20469463, 0.7071068, 0.14474094, -0.6921343, 0, 0, 0)
+light_color = Color(1.0834627, 1.2030357, 1.347699, 1)
+light_energy = 0.396
+light_negative = true
+shadow_opacity = 0.65
+shadow_blur = 10.0
+sky_mode = 2
+
+[node name="Sun2" type="DirectionalLight3D" parent="Lighting" unique_id=204481553]
 transform = Transform3D(0.70710677, -0.055478964, 0.70492697, 0, 0.99691737, 0.0784591, -0.70710677, -0.055478964, 0.70492697, 0, 0, 0)
 light_color = Color(1.353256, 1.1438694, 0.9868294, 1)
 shadow_enabled = true
 shadow_opacity = 0.65
 shadow_blur = 10.0
+sky_mode = 1
 
-[node name="BlackHole" type="DirectionalLight3D" parent="Lighting" unique_id=987678086]
+[node name="BlackHole2" type="DirectionalLight3D" parent="Lighting" unique_id=580681844]
 transform = Transform3D(-0.70710665, -0.055478975, -0.7049271, 7.450581e-09, 0.9969174, -0.0784591, 0.70710677, -0.05547897, -0.7049269, 0, 0, 0)
 light_color = Color(1.0834627, 1.2030357, 1.347699, 1)
 light_energy = 0.396
 light_negative = true
 shadow_opacity = 0.65
 shadow_blur = 10.0
+sky_mode = 1
 
 [node name="Lobby" parent="." unique_id=1403846718 instance=ExtResource("1_8pvmw")]
 
@@ -78,3 +131,41 @@ decrease_acceleration = 900.0
 transform = Transform3D(0.85, 0, 0, 0, 0.70710677, -0.6010408, 0, 0.70710677, 0.6010408, -0.37060547, -0.013092101, 79.82531)
 mesh = SubResource("BoxMesh_8pvmw")
 surface_material_override/0 = SubResource("StandardMaterial3D_uqoj6")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1930563290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0004673, 0)
+emitting = false
+amount = 4
+lifetime = 20.0
+speed_scale = 3.0
+explosiveness = 1.0
+randomness = 1.0
+collision_base_size = 1.0
+process_material = SubResource("ParticleProcessMaterial_n8ag8")
+draw_pass_1 = SubResource("BoxMesh_fwlan")
+
+[node name="GPUParticlesCollisionBox3D" type="GPUParticlesCollisionBox3D" parent="GPUParticles3D" unique_id=1992548504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6266785, -4.923295, 1.3583679)
+size = Vector3(160.62665, 14.937012, 152.33075)
+
+[node name="GPUParticles3D2" type="GPUParticles3D" parent="." unique_id=313056242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0004673, 0)
+amount = 1
+lifetime = 20.0
+speed_scale = 3.0
+explosiveness = 1.0
+randomness = 1.0
+collision_base_size = 1.0
+process_material = SubResource("ParticleProcessMaterial_n8ag8")
+draw_pass_1 = SubResource("BoxMesh_fwlan")
+
+[node name="GPUParticles3D3" type="GPUParticles3D" parent="." unique_id=89528368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0004673, 0)
+amount = 1
+lifetime = 20.0
+speed_scale = 3.0
+explosiveness = 1.0
+randomness = 1.0
+collision_base_size = 1.0
+process_material = SubResource("ParticleProcessMaterial_n8ag8")
+draw_pass_1 = SubResource("CylinderMesh_8pvmw")
