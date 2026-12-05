@@ -32,4 +32,4 @@ surface_material_override/0 = SubResource("StandardMaterial3D_uqoj6")
 transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("BoxShape3D_c3mwy")
 
-[connection signal="body_shape_entered" from="BouncePad/Area3D" to="." method="_on_area_3d_body_shape_entered"]
+[connection signal="body_shape_entered" from="BouncePad/Area3D" to="." method="_on_area_3d_body_shape_entered" binds= [NodePath("BouncePad")]]
