@@ -20,7 +20,7 @@ func physics_update(delta: float) -> void:
 	player.velocity.y = velocity_y - 98 * delta
 	player.move_and_slide()
 
-	if player.is_on_floor():
+	if player.raycast.is_colliding():
 		if input_direction:
 			finished.emit(WALKING)
 		else:

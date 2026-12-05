@@ -30,6 +30,9 @@ adjustment_saturation = 2.0
 
 [node name="Root" type="Node3D" unique_id=1862688916]
 
+[node name="Stairs" parent="." unique_id=1744467464 instance=ExtResource("4_4g5cr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.4491386, 0)
+
 [node name="Lighting" type="WorldEnvironment" parent="." unique_id=1541287240]
 environment = SubResource("Environment_8pvmw")
 
@@ -51,7 +54,7 @@ shadow_blur = 10.0
 directional_shadow_mode = 0
 sky_mode = 2
 
-[node name="Sun2" type="DirectionalLight3D" parent="Lighting" unique_id=204481553]
+[node name="Light" type="DirectionalLight3D" parent="Lighting" unique_id=204481553]
 transform = Transform3D(0.70710677, -0.055478964, 0.70492697, 0, 0.99691737, 0.0784591, -0.70710677, -0.055478964, 0.70492697, 0, 0, 0)
 light_color = Color(1.353256, 1.1438694, 0.9868294, 1)
 shadow_enabled = true
@@ -61,16 +64,6 @@ shadow_blur = 10.0
 directional_shadow_fade_start = 1.0
 sky_mode = 1
 
-[node name="BlackHole2" type="DirectionalLight3D" parent="Lighting" unique_id=580681844]
-transform = Transform3D(-0.70710665, -0.055478975, -0.7049271, 7.450581e-09, 0.9969174, -0.0784591, 0.70710677, -0.05547897, -0.7049269, 0, 0, 0)
-light_color = Color(1.0834627, 1.2030357, 1.347699, 1)
-light_energy = 0.396
-light_negative = true
-shadow_opacity = 0.65
-shadow_blur = 10.0
-directional_shadow_mode = 0
-sky_mode = 1
-
 [node name="Lobby" parent="." unique_id=1403846718 instance=ExtResource("1_8pvmw")]
 
 [node name="Player" parent="." unique_id=1112390985 instance=ExtResource("2_c3mwy")]
@@ -78,13 +71,16 @@ unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.4491386, 0)
 floor_stop_on_slope = false
 floor_max_angle = 1.553343
-floor_snap_length = 1.0
+floor_snap_length = 0.0
 speed = 16.0
 acceleration = 1000.0
 rotate_speed = 10.0
 jump_power = 35.0
 decrease_acceleration = 900.0
 
-[node name="Stairs" parent="." unique_id=1744467464 instance=ExtResource("4_4g5cr")]
-
 [node name="BouncePads" parent="." unique_id=858196518 instance=ExtResource("3_c3mwy")]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=200681762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.54421, 5.6366024, 47.956635)
+use_collision = true
+size = Vector3(1, 1, 51.410492)

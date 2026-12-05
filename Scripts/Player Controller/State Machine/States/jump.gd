@@ -17,9 +17,9 @@ func physics_update(delta: float) -> void:
 
 	player.acceleration = player._acceleration - player.decrease_acceleration
 	player.velocity = player.velocity.move_toward(move_direction * player.speed, player.acceleration * delta)
-	player.velocity.y += player.jump_power
+	player.velocity.y = player.jump_power
 
-	if not player.is_on_floor():
+	if not player.raycast2.is_colliding():
 		player.velocity.y = velocity_y - 98 * delta
 
 	player.move_and_slide()

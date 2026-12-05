@@ -12,15 +12,12 @@ func physics_update(delta: float) -> void:
 	move_direction.y = 0.0
 	move_direction = move_direction.normalized()
 
-	var velocity_y := player.velocity.y
-	player.velocity.y = 0.0
-
+	player.global_position.y = lerp(player.global_position.y, player.raycast.get_collision_point().y + 2, 30 * delta)
 	player.acceleration = player._acceleration
 	player.velocity = player.velocity.move_toward(move_direction * player.speed, player.acceleration * delta)
-	player.velocity.y = velocity_y - 98 * delta
 	player.move_and_slide()
 
-	if not player.is_on_floor():
+	if not player.raycast.is_colliding():
 		finished.emit(FALLING)
 	elif Input.is_action_pressed("space"):
 		finished.emit(JUMP)

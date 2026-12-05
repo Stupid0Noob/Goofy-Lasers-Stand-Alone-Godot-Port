@@ -15,6 +15,8 @@ extends CharacterBody3D
 @onready var _acceleration := acceleration
 @onready var forward := player.global_basis.z
 @onready var animation_player: AnimationTree = %AnimationTree
+@onready var raycast: RayCast3D = %RayCast3D
+@onready var raycast2: RayCast3D = %RayCast3D2
 
 var last_move_direction := forward
 

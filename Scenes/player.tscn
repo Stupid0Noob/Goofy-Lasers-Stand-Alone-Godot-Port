@@ -675,7 +675,6 @@ animation = &"walking"
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_gymyn"]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_1h4qu"]
-graph_offset = Vector2(-68.90082, -14.752068)
 nodes/output/position = Vector2(1280, 80)
 nodes/anim_walking/node = SubResource("AnimationNodeAnimation_8erm5")
 nodes/anim_walking/position = Vector2(-40, 260)
@@ -834,3 +833,11 @@ parameters/jump/blend_amount = 0.0
 parameters/falling/blend_amount = 0.0
 parameters/walking/blend_amount = 0.0
 script = ExtResource("10_qqcod")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1627260114]
+unique_name_in_owner = true
+target_position = Vector3(0, -5, 0)
+
+[node name="RayCast3D2" type="RayCast3D" parent="." unique_id=1839107232]
+unique_name_in_owner = true
+target_position = Vector3(0, -2.2, 0)
