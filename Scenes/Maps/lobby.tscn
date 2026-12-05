@@ -4593,7 +4593,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_cij32")
 
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_34m0b"]
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_st6ng"]
 points = PackedVector3Array(0.5, 0.5, -9.787083e-05, 0.5, 0.4742561, 0.15808535, 0.5, 0.4742561, -0.15818325, -0.5, 0.5, -9.787083e-05, -0.5, 0.4742561, 0.15808535, 0.5, 0.41601408, 0.27731007, 0.5, 0.41601408, -0.277408, -0.5, 0.4742561, -0.15818325, -0.5, 0.41601408, 0.27731007, 0.5, 0.35346514, 0.35346514, 0.5, 0.35346514, -0.35356304, -0.5, 0.41601408, -0.277408, -0.5, 0.35346514, 0.35346514, 0.5, 0.27731007, 0.41601408, 0.5, 0.27731007, -0.41611198, -0.5, 0.35346514, -0.35356304, -0.5, 0.27731007, 0.41601408, 0.5, 0.15808535, 0.4742561, 0.5, 0.15808535, -0.47435397, -0.5, 0.27731007, -0.41611198, -0.5, 0.15808535, 0.4742561, 0.5, -9.787083e-05, 0.5, 0.5, -9.787083e-05, -0.5, -0.5, 0.15808535, -0.47435397, -0.5, -9.787083e-05, 0.5, 0.5, -0.15818325, 0.4742561, 0.5, -0.15818325, -0.47435397, -0.5, -9.787083e-05, -0.5, -0.5, -0.15818325, 0.4742561, 0.5, -0.277408, 0.41601408, 0.5, -0.277408, -0.41611198, -0.5, -0.15818325, -0.47435397, -0.5, -0.277408, 0.41601408, 0.5, -0.35356304, 0.35346514, 0.5, -0.35356304, -0.35356304, -0.5, -0.277408, -0.41611198, -0.5, -0.35356304, 0.35346514, 0.5, -0.41611198, 0.27731007, 0.5, -0.41611198, -0.277408, -0.5, -0.35356304, -0.35356304, -0.5, -0.41611198, 0.27731007, 0.5, -0.47435397, 0.15808535, 0.5, -0.47435397, -0.15818325, -0.5, -0.41611198, -0.277408, -0.5, -0.47435397, 0.15808535, 0.5, -0.5, -9.787083e-05, -0.5, -0.47435397, -0.15818325, -0.5, -0.5, -9.787083e-05)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nojc6"]
@@ -6274,6 +6274,7 @@ metadata/extras = {
 }
 
 [node name="Decal" type="MeshInstance3D" parent="Parts/SpawnLocation" unique_id=272536583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015, 0, 0)
 mesh = SubResource("ArrayMesh_lrr2x")
 metadata/extras = {
 "RobloxDecalTextureId": "rbxasset://textures/SpawnLocation.png",
@@ -6344,8 +6345,9 @@ metadata/extras = {
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Parts/Brick" unique_id=1485200179]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Parts/Brick/StaticBody3D" unique_id=1623996224]
-shape = SubResource("ConvexPolygonShape3D_34m0b")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Parts/Brick/StaticBody3D" unique_id=1530304616]
+transform = Transform3D(4.094861, 0, 0, 0, 0.99999964, 0, 0, 0, 0.99999964, -1.5904063, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_st6ng")
 
 [node name="BouncePadHolder" type="MeshInstance3D" parent="Parts" unique_id=1916350406]
 transform = Transform3D(9.25, 0, 0, 0, 0, -8.308506, 0, 12.766113, 0, -0.34862128, -1.330188, 76.29379)

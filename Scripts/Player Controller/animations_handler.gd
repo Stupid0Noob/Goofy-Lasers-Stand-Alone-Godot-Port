@@ -22,5 +22,5 @@ func _process(delta: float) -> void:
 		Animator["parameters/falling/blend_amount"] = lerpf(Animator["parameters/falling/blend_amount"], 0.0, 10 * delta)
 	elif animation == "falling":
 		Animator["parameters/walking/blend_amount"] = lerpf(Animator["parameters/walking/blend_amount"], 0.0, 10 * delta)
-		Animator["parameters/jump/blend_amount"] = lerpf(Animator["parameters/jump/blend_amount"], 0.0, 10 * delta)
+		Animator["parameters/jump/blend_amount"] = lerpf(Animator["parameters/jump/blend_amount"], 1.0, 10 * delta)
 		Animator["parameters/falling/blend_amount"] = lerpf(Animator["parameters/falling/blend_amount"], 1.0, 10 * delta)

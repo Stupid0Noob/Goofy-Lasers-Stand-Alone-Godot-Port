@@ -2,7 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://c1scjs5x8303y" path="res://Scenes/Maps/lobby.tscn" id="1_8pvmw"]
 [ext_resource type="PackedScene" uid="uid://4hkrxtkoqaei" path="res://Scenes/player.tscn" id="2_c3mwy"]
-[ext_resource type="Script" uid="uid://doxw1iwvrmylf" path="res://Scripts/bounce_pads.gd" id="3_vnucn"]
+[ext_resource type="PackedScene" uid="uid://dr5473r1l78nu" path="res://Scenes/bounce_pads.tscn" id="3_c3mwy"]
+[ext_resource type="PackedScene" uid="uid://d124303jgbayn" path="res://Scenes/stairs.tscn" id="4_4g5cr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8pvmw"]
 sky_top_color = Color(0.047058824, 0.3529412, 0.7607843, 1)
@@ -18,33 +19,14 @@ sky_material = SubResource("ProceduralSkyMaterial_8pvmw")
 background_mode = 2
 sky = SubResource("Sky_i04dx")
 tonemap_mode = 3
-ssr_enabled = true
 ssao_enabled = true
-ssil_enabled = true
 glow_enabled = true
 glow_intensity = 0.25
-volumetric_fog_enabled = true
 volumetric_fog_density = 0.001
 volumetric_fog_emission = Color(0.6387527, 0.75818515, 1, 1)
 adjustment_enabled = true
 adjustment_contrast = 0.75
 adjustment_saturation = 2.0
-
-[sub_resource type="BoxMesh" id="BoxMesh_8pvmw"]
-size = Vector3(8.200195, 0.32373047, 8.23645)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uqoj6"]
-transparency = 1
-albedo_color = Color(5.7867866, 2.051865, 0, 0.88235295)
-metallic_specular = 0.0
-roughness = 0.0
-emission = Color(18.892157, 0, 0, 1)
-emission_energy_multiplier = 16.0
-uv1_scale = Vector3(5, 5, 5)
-uv2_scale = Vector3(0, 0, 0)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_c3mwy"]
-size = Vector3(8.200195, 0.32373047, 8.23645)
 
 [node name="Root" type="Node3D" unique_id=1862688916]
 
@@ -54,9 +36,9 @@ environment = SubResource("Environment_8pvmw")
 [node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=1933834857]
 transform = Transform3D(0.7071068, -0.1883496, 0.6815602, 0, 0.96387184, 0.26636654, -0.7071068, -0.1883496, 0.6815602, 0, 0, 0)
 light_color = Color(1.353, 0.96978915, 0.66569805, 1)
-shadow_enabled = true
 shadow_opacity = 0.65
 shadow_blur = 10.0
+directional_shadow_mode = 0
 sky_mode = 2
 
 [node name="BlackHole" type="DirectionalLight3D" parent="Lighting" unique_id=987678086]
@@ -66,14 +48,17 @@ light_energy = 0.396
 light_negative = true
 shadow_opacity = 0.65
 shadow_blur = 10.0
+directional_shadow_mode = 0
 sky_mode = 2
 
 [node name="Sun2" type="DirectionalLight3D" parent="Lighting" unique_id=204481553]
 transform = Transform3D(0.70710677, -0.055478964, 0.70492697, 0, 0.99691737, 0.0784591, -0.70710677, -0.055478964, 0.70492697, 0, 0, 0)
 light_color = Color(1.353256, 1.1438694, 0.9868294, 1)
 shadow_enabled = true
+shadow_bias = 0.0
 shadow_opacity = 0.65
 shadow_blur = 10.0
+directional_shadow_fade_start = 1.0
 sky_mode = 1
 
 [node name="BlackHole2" type="DirectionalLight3D" parent="Lighting" unique_id=580681844]
@@ -83,6 +68,7 @@ light_energy = 0.396
 light_negative = true
 shadow_opacity = 0.65
 shadow_blur = 10.0
+directional_shadow_mode = 0
 sky_mode = 1
 
 [node name="Lobby" parent="." unique_id=1403846718 instance=ExtResource("1_8pvmw")]
@@ -90,7 +76,6 @@ sky_mode = 1
 [node name="Player" parent="." unique_id=1112390985 instance=ExtResource("2_c3mwy")]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.4491386, 0)
-wall_min_slide_angle = 3.1415927
 floor_stop_on_slope = false
 floor_max_angle = 1.553343
 floor_snap_length = 1.0
@@ -100,18 +85,6 @@ rotate_speed = 10.0
 jump_power = 35.0
 decrease_acceleration = 900.0
 
-[node name="BouncePads" type="Node" parent="." unique_id=2027339697]
-script = ExtResource("3_vnucn")
+[node name="Stairs" parent="." unique_id=1744467464 instance=ExtResource("4_4g5cr")]
 
-[node name="BouncePad" type="MeshInstance3D" parent="BouncePads" unique_id=76806472]
-transform = Transform3D(0.85, 0, 0, 0, 0.70710677, -0.6010408, 0, 0.70710677, 0.6010408, -0.37060547, -0.013092101, 79.82531)
-mesh = SubResource("BoxMesh_8pvmw")
-surface_material_override/0 = SubResource("StandardMaterial3D_uqoj6")
-
-[node name="Area3D" type="Area3D" parent="BouncePads/BouncePad" unique_id=978708130]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BouncePads/BouncePad/Area3D" unique_id=1416518084]
-transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_c3mwy")
-
-[connection signal="body_shape_entered" from="BouncePads/BouncePad/Area3D" to="BouncePads" method="_on_area_3d_body_shape_entered"]
+[node name="BouncePads" parent="." unique_id=858196518 instance=ExtResource("3_c3mwy")]

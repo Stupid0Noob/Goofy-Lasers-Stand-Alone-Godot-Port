@@ -11,9 +11,8 @@
 [ext_resource type="Script" uid="uid://p68f3be2tdj" path="res://Scripts/Player Controller/camera_handler.gd" id="8_fd4e3"]
 [ext_resource type="Script" uid="uid://cks2akrk0gpkb" path="res://Scripts/Player Controller/animations_handler.gd" id="10_qqcod"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fwlan"]
-radius = 1.0537109
-height = 5.1243896
+[sub_resource type="BoxShape3D" id="BoxShape3D_vnucn"]
+size = Vector3(1.9942627, 1.9978638, 1)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_n8ag8"]
 
@@ -715,8 +714,8 @@ script = ExtResource("6_7dp3o")
 script = ExtResource("7_h4iuc")
 
 [node name="Hitbox" type="CollisionShape3D" parent="." unique_id=1448810851]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5673218, 0)
-shape = SubResource("CapsuleShape3D_fwlan")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0053100586, 1.004242, 0)
+shape = SubResource("BoxShape3D_vnucn")
 
 [node name="Pivot" type="Node3D" parent="." unique_id=411136931]
 unique_name_in_owner = true
