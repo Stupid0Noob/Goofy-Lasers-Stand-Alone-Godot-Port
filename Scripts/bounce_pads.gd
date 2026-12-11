@@ -2,7 +2,11 @@ extends Node
 
 @onready var player: CharacterBody3D = %Player
 
-func _on_area_3d_body_shape_entered(_u, body: Node3D, _us, _ed, hello) -> void:
-	if body == player:
-		player.velocity += get_node(hello).global_basis.y * 100
+func _ready() -> void:
+	for pad: Node3D in $".".get_children():
+		pad.get_node("Area3D").area_entered.connect(_on_player_enter.bind(pad))
+
+func _on_player_enter(hitbox: Area3D, pad: Node3D) -> void:
+	if hitbox == player.get_node("Hitbox"):
+		player.velocity += pad.global_basis.y * 100
 		player.move_and_slide()
