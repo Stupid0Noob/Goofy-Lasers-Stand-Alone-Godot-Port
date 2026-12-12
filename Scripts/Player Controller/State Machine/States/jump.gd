@@ -7,6 +7,8 @@ func exit() -> void:
 	pass
 
 func physics_update(delta: float) -> void:
+	if not is_multiplayer_authority(): return
+
 	var input_direction := Input.get_vector("a", "d", "w", "s") 
 	var move_direction := player.pivot.global_basis.z * input_direction.y + player.camera.global_basis.x * input_direction.x
 	move_direction.y = 0.0

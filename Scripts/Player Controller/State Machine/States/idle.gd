@@ -1,12 +1,14 @@
 extends PlayerState
 
 func enter(previous_state_path: String, data := {}) -> void:
-	player.animation_player.play("idle")
+	player.animation_player.play.rpc("idle")
 
 func exit() -> void:
 	pass
 
 func physics_update(delta: float) -> void:
+	if not is_multiplayer_authority(): return
+
 	var input_direction := Input.get_vector("a", "d", "w", "s") 
 
 	player.global_position.y = lerp(player.global_position.y, player.raycast.get_collision_point().y + 2, 30 * delta)

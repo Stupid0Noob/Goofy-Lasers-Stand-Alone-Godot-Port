@@ -3,6 +3,7 @@ extends AnimationTree
 @onready var Animator: AnimationTree = $"."
 var animation: String
 
+@rpc("call_local")
 func play(name: String):
 	animation = name
 

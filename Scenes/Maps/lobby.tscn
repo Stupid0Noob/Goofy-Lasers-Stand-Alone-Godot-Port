@@ -6346,7 +6346,6 @@ metadata/extras = {
 [node name="StaticBody3D" type="StaticBody3D" parent="Parts/Brick" unique_id=1485200179]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Parts/Brick/StaticBody3D" unique_id=1530304616]
-transform = Transform3D(4.094861, 0, 0, 0, 0.99999964, 0, 0, 0, 0.99999964, -1.5904063, 0, 0)
 shape = SubResource("ConvexPolygonShape3D_st6ng")
 
 [node name="BouncePadHolder" type="MeshInstance3D" parent="Parts" unique_id=1916350406]

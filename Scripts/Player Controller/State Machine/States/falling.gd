@@ -7,6 +7,8 @@ func exit() -> void:
 	pass
 
 func physics_update(delta: float) -> void:
+	if not is_multiplayer_authority(): return
+
 	var input_direction := Input.get_vector("a", "d", "w", "s") 
 	var move_direction := player.pivot.global_basis.z * input_direction.y + player.camera.global_basis.x * input_direction.x
 	var velocity_y := player.velocity.y
@@ -21,7 +23,7 @@ func physics_update(delta: float) -> void:
 	player.move_and_slide()
 
 	if not player.raycast.is_colliding():
-		player.animation_player.play("falling")
+		player.animation_player.play.rpc("falling")
 
 	if player.raycast2.is_colliding():
 		finished.emit(IDLE)

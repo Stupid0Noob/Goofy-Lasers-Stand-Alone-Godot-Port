@@ -10,6 +10,8 @@ var zoom := 10.0
 @export_range(0.0, 1.0) var sensitivity := 0.0
 
 func _input(event: InputEvent) -> void:
+	if not is_multiplayer_authority(): return
+
 	if event.is_action_pressed("right_mouse"):
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	if event.is_action_released("right_mouse"):
@@ -20,13 +22,19 @@ func _input(event: InputEvent) -> void:
 		zoom = clamp(zoom + 10.0, 0.0, 100.0)
 
 func _unhandled_input(event: InputEvent) -> void:	
+	if not is_multiplayer_authority(): return
+
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		camera_direction = event.relative * sensitivity
 
 func _physics_process(delta: float) -> void:
+	if not is_multiplayer_authority(): return
+
 	pivot.rotation.x -= camera_direction.y * delta
 	pivot.rotation.x = clamp(pivot.rotation.x, deg_to_rad(-60), deg_to_rad(60))
 	pivot.rotation.y -= camera_direction.x * delta
 	
 	camera_direction = Vector2.ZERO
 	crane.spring_length = lerp(crane.spring_length, zoom, 10 * delta)
+
+	camera.current = true

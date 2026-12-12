@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://j5ylltbkvldv"]
 
 [ext_resource type="PackedScene" uid="uid://c1scjs5x8303y" path="res://Scenes/Maps/lobby.tscn" id="1_8pvmw"]
-[ext_resource type="PackedScene" uid="uid://4hkrxtkoqaei" path="res://Scenes/player.tscn" id="2_c3mwy"]
+[ext_resource type="Script" uid="uid://kx6xrn5ndksj" path="res://Scripts/Server.gd" id="1_vnucn"]
 [ext_resource type="PackedScene" uid="uid://dr5473r1l78nu" path="res://Scenes/bounce_pads.tscn" id="3_c3mwy"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8pvmw"]
@@ -30,7 +30,8 @@ adjustment_enabled = true
 adjustment_contrast = 0.75
 adjustment_saturation = 2.0
 
-[node name="Root" type="Node3D" unique_id=1862688916]
+[node name="Root" type="Node" unique_id=1958433933]
+script = ExtResource("1_vnucn")
 
 [node name="Lighting" type="WorldEnvironment" parent="." unique_id=1541287240]
 environment = SubResource("Environment_8pvmw")
@@ -68,19 +69,52 @@ sky_mode = 1
 
 [node name="Lobby" parent="." unique_id=1403846718 instance=ExtResource("1_8pvmw")]
 
-[node name="Player" parent="." unique_id=1112390985 instance=ExtResource("2_c3mwy")]
-unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.4491386, 0)
-slide_on_ceiling = false
-wall_min_slide_angle = 0.0
-floor_stop_on_slope = false
-floor_block_on_wall = false
-floor_max_angle = 0.0
-floor_snap_length = 0.0
-speed = 20.0
-acceleration = 1000.0
-rotate_speed = 10.0
-jump_power = 30.0
-decrease_acceleration = 900.0
-
 [node name="BouncePads" parent="." unique_id=858196518 instance=ExtResource("3_c3mwy")]
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=980014611]
+_spawnable_scenes = PackedStringArray("uid://4hkrxtkoqaei")
+spawn_path = NodePath("..")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=524349768]
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=87514837]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 796.0
+offset_top = 465.0
+offset_right = -796.0
+offset_bottom = -465.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Panel" unique_id=1733178895]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Panel/MarginContainer" unique_id=1032389934]
+layout_mode = 2
+
+[node name="Host" type="Button" parent="CanvasLayer/Panel/MarginContainer/VBoxContainer" unique_id=983556610]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Host"
+
+[node name="Join" type="Button" parent="CanvasLayer/Panel/MarginContainer/VBoxContainer" unique_id=1261182641]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Join"
+
+[node name="IP" type="LineEdit" parent="CanvasLayer/Panel/MarginContainer/VBoxContainer" unique_id=484197460]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "give ip plz"
+alignment = 1

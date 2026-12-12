@@ -19,7 +19,12 @@ extends CharacterBody3D
 @onready var raycast2: RayCast3D = %RayCast3D2
 var last_move_direction := forward
 
+func _enter_tree() -> void:
+	set_multiplayer_authority(str(name).to_int())
+
 func _physics_process(delta: float) -> void:
+	if not is_multiplayer_authority(): return
+
 	var input := Input.get_vector("a", "d", "w", "s")
 	var move_direction := pivot.global_basis.z * input.y + camera.global_basis.x * input.x
 	move_direction.y = 0.0
@@ -28,4 +33,4 @@ func _physics_process(delta: float) -> void:
 	if move_direction.length() > 0.2:
 		last_move_direction = move_direction
 	
-	player.rotation.y = lerp_angle(player.rotation.y, forward.signed_angle_to(last_move_direction, Vector3.UP) , rotate_speed * delta)
+	player.global_rotation.y = lerp_angle(player.global_rotation.y, forward.signed_angle_to(last_move_direction, Vector3.UP) , rotate_speed * delta)
