@@ -10,14 +10,13 @@ extends CharacterBody3D
 
 @onready var pivot: Node3D = %Pivot
 @onready var camera: Camera3D = %Camera
-@onready var player: Node3D = $Model
+@onready var player: Node3D = $stickman_armature
 @onready var crane: SpringArm3D = %Crane
 @onready var _acceleration := acceleration
 @onready var forward := player.global_basis.z
 @onready var animation_player: AnimationTree = %AnimationTree
 @onready var raycast: RayCast3D = %RayCast3D
 @onready var raycast2: RayCast3D = %RayCast3D2
-
 var last_move_direction := forward
 
 func _physics_process(delta: float) -> void:
@@ -29,5 +28,4 @@ func _physics_process(delta: float) -> void:
 	if move_direction.length() > 0.2:
 		last_move_direction = move_direction
 	
-	var target := forward.signed_angle_to(last_move_direction, Vector3.UP)
-	player.rotation.y = lerp_angle(player.rotation.y, target, rotate_speed * delta)
+	player.rotation.y = lerp_angle(player.rotation.y, forward.signed_angle_to(last_move_direction, Vector3.UP) , rotate_speed * delta)

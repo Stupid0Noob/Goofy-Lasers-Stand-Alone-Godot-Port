@@ -11,9 +11,9 @@ func physics_update(delta: float) -> void:
 
 	player.global_position.y = lerp(player.global_position.y, player.raycast.get_collision_point().y + 2, 30 * delta)
 
-	if not player.raycast.is_colliding():
+	if not player.raycast2.is_colliding():
 		finished.emit(FALLING)
-	elif Input.is_action_pressed("space"):
+	elif Input.is_action_pressed("space") and player.raycast2.is_colliding():
 		finished.emit(JUMP)
 	elif input_direction:
 		finished.emit(WALKING)

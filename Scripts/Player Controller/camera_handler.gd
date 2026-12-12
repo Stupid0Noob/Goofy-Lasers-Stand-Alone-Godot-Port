@@ -3,12 +3,11 @@ extends Node
 @onready var pivot: Node3D = %Pivot
 @onready var camera: Camera3D = %Camera
 @onready var crane: SpringArm3D = %Crane
+var camera_direction := Vector2.ZERO
+var zoom := 10.0
 
 @export_group("Camera")
 @export_range(0.0, 1.0) var sensitivity := 0.0
-
-var camera_direction := Vector2.ZERO
-var zoom := 10.0
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("right_mouse"):
@@ -30,5 +29,4 @@ func _physics_process(delta: float) -> void:
 	pivot.rotation.y -= camera_direction.x * delta
 	
 	camera_direction = Vector2.ZERO
-
 	crane.spring_length = lerp(crane.spring_length, zoom, 10 * delta)

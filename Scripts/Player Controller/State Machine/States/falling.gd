@@ -1,7 +1,7 @@
 extends PlayerState
 
 func enter(previous_state_path: String, data := {}) -> void:
-	player.animation_player.play("falling")
+	pass
 
 func exit() -> void:
 	pass
@@ -9,19 +9,19 @@ func exit() -> void:
 func physics_update(delta: float) -> void:
 	var input_direction := Input.get_vector("a", "d", "w", "s") 
 	var move_direction := player.pivot.global_basis.z * input_direction.y + player.camera.global_basis.x * input_direction.x
+	var velocity_y := player.velocity.y
+
 	move_direction.y = 0.0
 	move_direction = move_direction.normalized()
 
-	var velocity_y := player.velocity.y
 	player.velocity.y = 0.0
-
 	player.acceleration = player._acceleration - player.decrease_acceleration
 	player.velocity = player.velocity.move_toward(move_direction * player.speed, player.acceleration * delta)
 	player.velocity.y = velocity_y - 98 * delta
 	player.move_and_slide()
 
-	if player.raycast.is_colliding():
-		if input_direction:
-			finished.emit(WALKING)
-		else:
-			finished.emit(IDLE)
+	if not player.raycast.is_colliding():
+		player.animation_player.play("falling")
+
+	if player.raycast2.is_colliding():
+		finished.emit(IDLE)
