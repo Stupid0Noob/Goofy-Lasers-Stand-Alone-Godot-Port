@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c1scjs5x8303y" path="res://Scenes/Maps/lobby.tscn" id="1_8pvmw"]
 [ext_resource type="Script" uid="uid://kx6xrn5ndksj" path="res://Scripts/Server.gd" id="1_vnucn"]
 [ext_resource type="PackedScene" uid="uid://dr5473r1l78nu" path="res://Scenes/bounce_pads.tscn" id="3_c3mwy"]
+[ext_resource type="Script" uid="uid://dtmer7tfarbdy" path="res://Scripts/weapon_giver.gd" id="4_c3mwy"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8pvmw"]
 sky_top_color = Color(0.047058824, 0.3529412, 0.7607843, 1)
@@ -118,3 +119,6 @@ unique_name_in_owner = true
 layout_mode = 2
 placeholder_text = "give ip plz"
 alignment = 1
+
+[node name="WeaponGiver" type="Node" parent="." unique_id=1053669460]
+script = ExtResource("4_c3mwy")

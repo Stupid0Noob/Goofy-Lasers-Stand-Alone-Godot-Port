@@ -129,7 +129,7 @@ billboard_mode = 1
 [node name="Firecracker" type="Node3D" unique_id=243960132]
 
 [node name="WristBand" type="Node3D" parent="." unique_id=1664323707]
-transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, 0, 0, 0)
+transform = Transform3D(0.45, 0, 0, 0, 0.45, 0, 0, 0, 0.45, 0, 0, 0)
 metadata/extras = {
 "RobloxInstanceType": "Folder",
 "RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c6e"
