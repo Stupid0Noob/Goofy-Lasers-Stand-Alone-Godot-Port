@@ -1,0 +1,214 @@
+[gd_scene format=4 uid="uid://dnob54gbyaukp"]
+
+[ext_resource type="Texture2D" uid="uid://8ppmr8k1s2mj" path="res://Assets/Textures/[CITYPNG.COM]Download White Circle PNG - 1500x1500.png" id="1_nx4rm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5g1s4"]
+resource_name = "material_17"
+albedo_color = Color(1, 0.6938041, 0.5059693, 1)
+metallic = 1.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_u407u"]
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAwAAAAIAAQAAAAQAAAADAAUAAwABAAYAAAAHAAQABwABAAQABwAAAAUAAQAHAAYAAwAHAAUABwADAAYA"),
+"name": "material_17",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("////////AAD//wAAAAAAAP//AAD//wAAAAAAAP//AAD/////AAAAAAAA/////wAAAAAAAAAAAAAAAP//AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_a2vax"]
+resource_name = "Export_Projector9"
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"attribute_data": PackedByteArray("/3A4/wAAAAD/cDj///////9wOP///wAA/3A4/wAA////cDj/AAAAAP9wOP///////3A4////AAD/cDj/AAD///9wOP8AAAAA/3A4////////cDj///8AAP9wOP8AAP///3A4/wAAAAD/cDj///////9wOP///wAA/3A4/wAA////cDj/AAAAAP9wOP///////3A4////AAD/cDj/AAD///9wOP8AAAAA/3A4////////cDj///8AAP9wOP8AAP//"),
+"format": 34896613407,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQAAAAMABAAFAAYABQAEAAcACAAJAAoACQAIAAsADAANAA4ADQAMAA8AEAARABIAEQAQABMAFAAVABYAFQAUABcA"),
+"material": SubResource("StandardMaterial3D_5g1s4"),
+"name": "material_17",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("////////qir//wAAAACqKv//AAD//6oq/////wAAqir///////+qKgAA//8AAKoq/////wAAqioAAP////+qKv///////wAAAAAAAP//AAAAAP////8AAP//AAD//wAAAAAAAP//qioAAP//AACqKgAA/////6oqAAAAAAAAqir//wAAAACqKgAAAAD//6oq//8AAP//qioAAAAAAACqKgAA//8AAAAA//8AAAAAAAD/////AAAAAAAAAAAAAAAAqqpUVaqqVFWqqlRVqqpUVVTVqipU1aoqVNWqKlTVqir/f/9//3//f/9//3//f/9/VNVU1VTVVNVU1VTVVNVU1aoqVNWqKlTVqipU1aoqVNX///9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_u407u")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rxt4v"]
+albedo_color = Color(2.2566288, 1.0966254, 0.4006235, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3i5l4"]
+resource_name = "material_2"
+albedo_color = Color(0.5532369, 0.5532369, 0.5532369, 1)
+metallic = 1.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_f46sm"]
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAwAAAAIAAQAAAAQAAAADAAUAAwABAAYAAAAHAAQABwABAAQABwAAAAUAAQAHAAYAAwAHAAUABwADAAYA"),
+"name": "material_2",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("////////AAD//wAAAAAAAP//AAD//wAAAAAAAP//AAD/////AAAAAAAA/////wAAAAAAAAAAAAAAAP//AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_usnfj"]
+resource_name = "Export_DecorMiddle"
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"attribute_data": PackedByteArray("RERE/wAAAABERET//////0RERP///wAARERE/wAA//9ERET/AAAAAERERP//////RERE////AABERET/AAD//0RERP8AAAAARERE//////9ERET///8AAERERP8AAP//RERE/wAAAABERET//////0RERP///wAARERE/wAA//9ERET/AAAAAERERP//////RERE////AABERET/AAD//0RERP8AAAAARERE//////9ERET///8AAERERP8AAP//"),
+"format": 34896613407,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQAAAAMABAAFAAYABQAEAAcACAAJAAoACQAIAAsADAANAA4ADQAMAA8AEAARABIAEQAQABMAFAAVABYAFQAUABcA"),
+"material": SubResource("StandardMaterial3D_3i5l4"),
+"name": "material_2",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("////////qir//wAAAACqKv//AAD//6oq/////wAAqir///////+qKgAA//8AAKoq/////wAAqioAAP////+qKv///////wAAAAAAAP//AAAAAP////8AAP//AAD//wAAAAAAAP//qioAAP//AACqKgAA/////6oqAAAAAAAAqir//wAAAACqKgAAAAD//6oq//8AAP//qioAAAAAAACqKgAA//8AAAAA//8AAAAAAAD/////AAAAAAAAAAAAAAAAqqpUVaqqVFWqqlRVqqpUVVTVqipU1aoqVNWqKlTVqir/f/9//3//f/9//3//f/9/VNVU1VTVVNVU1VTVVNVU1aoqVNWqKlTVqipU1aoqVNX///9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_f46sm")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4dqkn"]
+albedo_color = Color(2.2566288, 1.0966254, 0.4006235, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4hhl8"]
+resource_name = "material_3"
+albedo_color = Color(0, 0, 0, 1)
+metallic = 1.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ylsw3"]
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAwAAAAIAAQAAAAQAAAADAAUAAwABAAYAAAAHAAQABwABAAQABwAAAAUAAQAHAAYAAwAHAAUABwADAAYA"),
+"name": "material_3",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("////////AAD//wAAAAAAAP//AAD//wAAAAAAAP//AAD/////AAAAAAAA/////wAAAAAAAAAAAAAAAP//AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_fda24"]
+resource_name = "Export_DecorMiddle2"
+_surfaces = [{
+"aabb": AABB(-0.5, -0.5, -0.5, 1, 1, 1),
+"attribute_data": PackedByteArray("AAAA/wAAAAAAAAD//////wAAAP///wAAAAAA/wAA//8AAAD/AAAAAAAAAP//////AAAA////AAAAAAD/AAD//wAAAP8AAAAAAAAA//////8AAAD///8AAAAAAP8AAP//AAAA/wAAAAAAAAD//////wAAAP///wAAAAAA/wAA//8AAAD/AAAAAAAAAP//////AAAA////AAAAAAD/AAD//wAAAP8AAAAAAAAA//////8AAAD///8AAAAAAP8AAP//"),
+"format": 34896613407,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQAAAAMABAAFAAYABQAEAAcACAAJAAoACQAIAAsADAANAA4ADQAMAA8AEAARABIAEQAQABMAFAAVABYAFQAUABcA"),
+"material": SubResource("StandardMaterial3D_4hhl8"),
+"name": "material_3",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("////////qir//wAAAACqKv//AAD//6oq/////wAAqir///////+qKgAA//8AAKoq/////wAAqioAAP////+qKv///////wAAAAAAAP//AAAAAP////8AAP//AAD//wAAAAAAAP//qioAAP//AACqKgAA/////6oqAAAAAAAAqir//wAAAACqKgAAAAD//6oq//8AAP//qioAAAAAAACqKgAA//8AAAAA//8AAAAAAAD/////AAAAAAAAAAAAAAAAqqpUVaqqVFWqqlRVqqpUVVTVqipU1aoqVNWqKlTVqir/f/9//3//f/9//3//f/9/VNVU1VTVVNVU1VTVVNVU1aoqVNWqKlTVqipU1aoqVNX///9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_ylsw3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mwpsh"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(2.2566288, 1.0966254, 0.4006235, 1)
+albedo_texture = ExtResource("1_nx4rm")
+billboard_mode = 1
+
+[node name="Firecracker" type="Node3D" unique_id=243960132]
+
+[node name="WristBand" type="Node3D" parent="." unique_id=1664323707]
+transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, 0, 0, 0)
+metadata/extras = {
+"RobloxInstanceType": "Folder",
+"RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c6e"
+}
+
+[node name="Projector" type="MeshInstance3D" parent="WristBand" unique_id=385578621]
+transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.15, 0, 0, -0.5499878)
+mesh = SubResource("ArrayMesh_a2vax")
+surface_material_override/0 = SubResource("StandardMaterial3D_rxt4v")
+metadata/extras = {
+"Anchored": false,
+"Color": "(255, 112, 56)",
+"Material": "neon",
+"RobloxInstanceType": "Part",
+"RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c73",
+"Shape": "Block",
+"Transparency": 0.0
+}
+
+[node name="Support" type="MeshInstance3D" parent="WristBand" unique_id=616798878]
+transform = Transform3D(0.54999995, 0, 0, 0, 0.5, 0, 0, 0, 0.09999995, 0, 0, -0.5249939)
+mesh = SubResource("ArrayMesh_usnfj")
+metadata/extras = {
+"Anchored": false,
+"Color": "(68, 68, 68)",
+"Material": "ceramictiles",
+"RobloxInstanceType": "Part",
+"RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c72",
+"Shape": "Block",
+"Transparency": 0.0
+}
+
+[node name="Band" type="MeshInstance3D" parent="WristBand" unique_id=536920885]
+transform = Transform3D(1.1, 0, 0, 0, 0.1, 0, 0, 0, 1.1, 0, -0.25, 0)
+mesh = SubResource("ArrayMesh_a2vax")
+surface_material_override/0 = SubResource("StandardMaterial3D_4dqkn")
+metadata/extras = {
+"Anchored": false,
+"Color": "(255, 112, 56)",
+"Material": "neon",
+"RobloxInstanceType": "Part",
+"RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c71",
+"Shape": "Block",
+"Transparency": 0.0
+}
+
+[node name="Band2" type="MeshInstance3D" parent="WristBand" unique_id=2015620371]
+transform = Transform3D(1.1, 0, 0, 0, 0.1, 0, 0, 0, 1.1, 0, 0.25, 0)
+mesh = SubResource("ArrayMesh_a2vax")
+surface_material_override/0 = SubResource("StandardMaterial3D_4dqkn")
+metadata/extras = {
+"Anchored": false,
+"Color": "(255, 112, 56)",
+"Material": "neon",
+"RobloxInstanceType": "Part",
+"RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c70",
+"Shape": "Block",
+"Transparency": 0.0
+}
+
+[node name="BackEnd" type="MeshInstance3D" parent="WristBand" unique_id=826391407]
+transform = Transform3D(1.05, 0, 0, 0, 0.5, 0, 0, 0, 1.05, 0, 0, 0)
+mesh = SubResource("ArrayMesh_fda24")
+metadata/extras = {
+"Anchored": false,
+"Color": "(0, 0, 0)",
+"Material": "metal",
+"RobloxInstanceType": "Part",
+"RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c6f",
+"Shape": "Block",
+"Transparency": 0.0
+}
+
+[node name="Orb" type="Sprite3D" parent="WristBand" unique_id=692697421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.2359009)
+material_override = SubResource("StandardMaterial3D_mwpsh")
+cast_shadow = 0
+modulate = Color(1, 1, 0.4509804, 1)
+pixel_size = 0.00055
+billboard = 1
+double_sided = false
+texture = ExtResource("1_nx4rm")

@@ -31,4 +31,4 @@ func _transition_to_next_state(target_state_path: String, data: Dictionary = {})
 	var previous_state_path := state.name
 	state.exit()
 	state = get_node(target_state_path)
-	state.enter(previous_state_path, data)
+	state.enter.rpc(previous_state_path, data)

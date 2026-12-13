@@ -1,7 +1,6 @@
 extends Node
 
 const PORT = 9999
-const Player_Model = preload("res://Scenes/player.tscn")
 
 @onready var host_button: Button = %Host
 @onready var join_button: Button = %Join
@@ -18,6 +17,7 @@ func create_server():
 	enet_peer.create_server(PORT)
 	multiplayer.multiplayer_peer = enet_peer
 	multiplayer.peer_connected.connect(spawn_player)
+	multiplayer.peer_disconnected.connect(kill_player)
 	spawn_player(multiplayer.get_unique_id())
 
 func join_server():
@@ -26,6 +26,16 @@ func join_server():
 	multiplayer.multiplayer_peer = enet_peer
 
 func spawn_player(peer_id):
-	var player = Player_Model.instantiate()
+	var player = preload("res://Scenes/player.tscn").instantiate()
+
 	player.name = str(peer_id)
 	add_child(player)
+
+func kill_player(peer_id):
+	var player = get_node_or_null(str(peer_id))
+	var death_particles = preload("res://Scenes/player_death.tscn").instantiate()
+
+	if player:
+		add_child(death_particles)
+		death_particles.global_transform = player.global_transform
+		player.queue_free()

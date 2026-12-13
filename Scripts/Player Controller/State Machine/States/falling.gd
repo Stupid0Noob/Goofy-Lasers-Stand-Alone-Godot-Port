@@ -23,7 +23,10 @@ func physics_update(delta: float) -> void:
 	player.move_and_slide()
 
 	if not player.raycast.is_colliding():
-		player.animation_player.play.rpc("falling")
+		player.animation_player.set("parameters/Movements/conditions/Falling", true)
+		player.animation_player.set("parameters/Movements/conditions/Idle", false)
+		player.animation_player.set("parameters/Movements/conditions/Running", false)
+		player.animation_player.set("parameters/Movements/conditions/Jump", false)
 
 	if player.raycast2.is_colliding():
 		finished.emit(IDLE)

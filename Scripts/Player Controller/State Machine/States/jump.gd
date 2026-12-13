@@ -1,7 +1,11 @@
 extends PlayerState
 
+@rpc("call_local")
 func enter(previous_state_path: String, data := {}) -> void:
-	pass
+	player.animation_player.set("parameters/Movements/conditions/Falling", false)
+	player.animation_player.set("parameters/Movements/conditions/Idle", false)
+	player.animation_player.set("parameters/Movements/conditions/Running", false)
+	player.animation_player.set("parameters/Movements/conditions/Jump", true)
 
 func exit() -> void:
 	pass

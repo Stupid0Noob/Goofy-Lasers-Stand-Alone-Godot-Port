@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://c1scjs5x8303y"]
 
-[ext_resource type="Texture2D" uid="uid://2bshstxujtam" path="res://Assets/Imported Maps/Lobby_0.png" id="1_tm1g2"]
-[ext_resource type="Texture2D" uid="uid://di7vlew6gft0x" path="res://Assets/Imported Maps/Lobby_1.png" id="2_a311e"]
+[ext_resource type="Texture2D" uid="uid://2bshstxujtam" path="res://Assets/Models/Maps/Lobby_0.png" id="1_tm1g2"]
+[ext_resource type="Texture2D" uid="uid://di7vlew6gft0x" path="res://Assets/Models/Maps/Lobby_1.png" id="2_a311e"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ucmen"]
 transparency = 1

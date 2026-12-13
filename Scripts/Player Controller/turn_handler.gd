@@ -7,6 +7,7 @@ extends CharacterBody3D
 @export var rotate_speed := 0.0
 @export var jump_power := 0.0
 @export var decrease_acceleration := 0.0
+@export var health := 100.0
 
 @onready var pivot: Node3D = %Pivot
 @onready var camera: Camera3D = %Camera
