@@ -8,7 +8,6 @@ extends CharacterBody3D
 @export var jump_power := 0.0
 @export var decrease_acceleration := 0.0
 @export var health := 100.0
-@export var previous_weapon: Node3D
 
 @onready var pivot: Node3D = %Pivot
 @onready var camera: Camera3D = %Camera
@@ -19,6 +18,7 @@ extends CharacterBody3D
 @onready var animation_player: AnimationTree = %AnimationTree
 @onready var raycast: RayCast3D = %RayCast3D
 @onready var raycast2: RayCast3D = %RayCast3D2
+@onready var inventory: Node = %Inventory
 var last_move_direction := forward
 
 func _enter_tree() -> void:

@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://bq78pgjf5vsjt"]
 
-[ext_resource type="Script" uid="uid://c3hosr0nkrmtr" path="res://Scripts/player_death.gd" id="1_cb3vf"]
+[ext_resource type="Script" uid="uid://c3hosr0nkrmtr" path="res://Scripts/Player Controller/player_death.gd" id="1_cb3vf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qdw35"]
 resource_name = "stick_mat"

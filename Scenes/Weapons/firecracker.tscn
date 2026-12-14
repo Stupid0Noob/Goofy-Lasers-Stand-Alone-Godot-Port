@@ -127,6 +127,7 @@ albedo_texture = ExtResource("1_nx4rm")
 billboard_mode = 1
 
 [node name="Firecracker" type="Node3D" unique_id=243960132]
+metadata/Type = &"Light"
 
 [node name="WristBand" type="Node3D" parent="." unique_id=1664323707]
 transform = Transform3D(0.45, 0, 0, 0, 0.45, 0, 0, 0, 0.45, 0, 0, 0)
