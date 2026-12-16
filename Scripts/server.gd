@@ -1,7 +1,8 @@
-extends Node
+extends Node3D
 
 const PORT = 9999
 
+@onready var workspace: Node
 @onready var host_button: Button = %Host
 @onready var join_button: Button = %Join
 @onready var ip_andrew: LineEdit = %IP
@@ -26,14 +27,14 @@ func join_server():
 	multiplayer.multiplayer_peer = enet_peer
 
 func spawn_player(peer_id):
-	var player = preload("res://Scenes/player.tscn").instantiate()
+	var player = preload("uid://4hkrxtkoqaei").instantiate()
 
 	player.name = str(peer_id)
 	add_child(player)
 
 func kill_player(peer_id):
 	var player = get_node_or_null(str(peer_id))
-	var death_particles = preload("res://Scenes/player_death.tscn").instantiate()
+	var death_particles = preload("uid://bq78pgjf5vsjt").instantiate()
 
 	if player:
 		add_child(death_particles)

@@ -20,9 +20,25 @@ extends CharacterBody3D
 @onready var raycast2: RayCast3D = %RayCast3D2
 @onready var inventory: Node = %Inventory
 var last_move_direction := forward
+var shift_lock := false
 
 func _enter_tree() -> void:
 	set_multiplayer_authority(str(name).to_int())
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("right_mouse") and not shift_lock:
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	if event.is_action_released("right_mouse") and not shift_lock:
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	if event.is_action_pressed("shift_lock"):
+		shift_lock = not shift_lock
+		
+		if shift_lock:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+			crane.position.x = 1.0
+		else:
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+			crane.position.x = 0.0
 
 func _physics_process(delta: float) -> void:
 	if not is_multiplayer_authority(): return
@@ -32,7 +48,11 @@ func _physics_process(delta: float) -> void:
 	move_direction.y = 0.0
 	move_direction = move_direction.normalized()
 
-	if move_direction.length() > 0.2:
-		last_move_direction = move_direction
-	
-	player.global_rotation.y = lerp_angle(player.global_rotation.y, forward.signed_angle_to(last_move_direction, Vector3.UP) , rotate_speed * delta)
+	if not shift_lock:
+		if move_direction.length() > 0:
+			last_move_direction = move_direction
+		
+		player.rotation.y = lerp_angle(player.rotation.y, forward.signed_angle_to(last_move_direction, Vector3.UP) , rotate_speed * delta)
+	else:
+		player.rotation.y = camera.get_node("Marker3D").global_rotation.y
+		last_move_direction = -camera.global_basis.z

@@ -1,6 +1,14 @@
 [gd_scene format=4 uid="uid://dnob54gbyaukp"]
 
-[ext_resource type="Texture2D" uid="uid://8ppmr8k1s2mj" path="res://Assets/Textures/[CITYPNG.COM]Download White Circle PNG - 1500x1500.png" id="1_nx4rm"]
+[ext_resource type="Script" uid="uid://cu7m6u6xcdmvr" path="res://Scripts/Weapons/Firecracker/firecracker.gd" id="1_6jkmp"]
+[ext_resource type="Texture2D" uid="uid://8ppmr8k1s2mj" path="res://Assets/Textures/[CITYPNG.COM]Download White Circle PNG - 1500x1500.png" id="2_ickyn"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mwpsh"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(2.2566288, 1.0966254, 0.4006235, 1)
+albedo_texture = ExtResource("2_ickyn")
+billboard_mode = 1
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5g1s4"]
 resource_name = "material_17"
@@ -119,15 +127,13 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ylsw3")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mwpsh"]
-transparency = 1
-shading_mode = 0
-albedo_color = Color(2.2566288, 1.0966254, 0.4006235, 1)
-albedo_texture = ExtResource("1_nx4rm")
-billboard_mode = 1
-
 [node name="Firecracker" type="Node3D" unique_id=243960132]
-metadata/Type = &"Light"
+script = ExtResource("1_6jkmp")
+type = &"Light"
+damage = 4.5
+damage_scale = 2.0
+bounces = 7
+cooldown = 1.0
 
 [node name="WristBand" type="Node3D" parent="." unique_id=1664323707]
 transform = Transform3D(0.45, 0, 0, 0, 0.45, 0, 0, 0, 0.45, 0, 0, 0)
@@ -135,6 +141,16 @@ metadata/extras = {
 "RobloxInstanceType": "Folder",
 "RobloxUniqueId": "546c4a09-76c4-b146-080f-d93b00005c6e"
 }
+
+[node name="Orb" type="Sprite3D" parent="WristBand" unique_id=1359848306]
+transform = Transform3D(0.44999874, 0, 0, 0, -1.9670125e-08, 0.44999874, 0, -0.45, -1.9670068e-08, 0, 0, -2.2355556)
+material_override = SubResource("StandardMaterial3D_mwpsh")
+cast_shadow = 0
+modulate = Color(1, 1, 0.4509804, 1)
+pixel_size = 0.00055
+billboard = 1
+double_sided = false
+texture = ExtResource("2_ickyn")
 
 [node name="Projector" type="MeshInstance3D" parent="WristBand" unique_id=385578621]
 transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.15, 0, 0, -0.5499878)
@@ -203,13 +219,3 @@ metadata/extras = {
 "Shape": "Block",
 "Transparency": 0.0
 }
-
-[node name="Orb" type="Sprite3D" parent="WristBand" unique_id=692697421]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.2359009)
-material_override = SubResource("StandardMaterial3D_mwpsh")
-cast_shadow = 0
-modulate = Color(1, 1, 0.4509804, 1)
-pixel_size = 0.00055
-billboard = 1
-double_sided = false
-texture = ExtResource("1_nx4rm")

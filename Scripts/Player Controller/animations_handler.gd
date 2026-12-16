@@ -46,4 +46,7 @@ func _process(delta: float) -> void:
 		set("parameters/Weapons/conditions/Heavy", true)
 		set("parameters/Unholster/blend_amount", lerp(get("parameters/Unholster/blend_amount"), 1.0, 10.0 * delta))
 	elif weapon_animation_name == "None":
+		set("parameters/Weapons/conditions/Light", false)
+		set("parameters/Weapons/conditions/Medium", false)
+		set("parameters/Weapons/conditions/Heavy", false)
 		set("parameters/Unholster/blend_amount", lerp(get("parameters/Unholster/blend_amount"), 0.0, 10.0 * delta))

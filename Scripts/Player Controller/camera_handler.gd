@@ -12,10 +12,6 @@ var zoom := 10.0
 func _input(event: InputEvent) -> void:
 	if not is_multiplayer_authority(): return
 
-	if event.is_action_pressed("right_mouse"):
-		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	if event.is_action_released("right_mouse"):
-		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	if event.is_action_pressed("scroll_up"):
 		zoom = clamp(zoom - 10.0, 0.0, 100.0)
 	if event.is_action_pressed("scroll_down"):

@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://bdq0fsb8rt37d"]
+
+[ext_resource type="Script" uid="uid://cjgb7ghpigq46" path="res://Scripts/Weapons/Firecracker/config.gd" id="1_2jnry"]
+[ext_resource type="Texture2D" uid="uid://8ppmr8k1s2mj" path="res://Assets/Textures/[CITYPNG.COM]Download White Circle PNG - 1500x1500.png" id="1_uvu42"]
+
+[sub_resource type="Curve3D" id="Curve3D_t7p2a"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 15, 0, 0, 0, 0, 10, 0, 0, 0, 15, 0, 10, 0, 0, 0, 0, 0, 0, 30),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jrr7q"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(2.2566288, 1.0966254, 0.4006235, 1)
+albedo_texture = ExtResource("1_uvu42")
+billboard_mode = 1
+
+[sub_resource type="Curve" id="Curve_v4tlf"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_ltfhf"]
+interpolation_color_space = 2
+offsets = PackedFloat32Array(0, 0.5276485)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="Firecracker_Orb" type="Path3D" unique_id=285574725]
+curve = SubResource("Curve3D_t7p2a")
+script = ExtResource("1_2jnry")
+damage = 4.5
+damage_scale = 2.0
+cooldown = 1.0
+speed = 0.85
+bounces = 7
+gravity = 15.0
+bounce_height = 7.0
+metadata/bounce = 0
+metadata/is_on_ground = true
+
+[node name="PathFollow3D" type="PathFollow3D" parent="." unique_id=96284141]
+transform = Transform3D(0.99999714, 0, 0, 0, 1, 0, 0, 0, 0.99999714, 0, 0, 0)
+rotation_mode = 0
+loop = false
+tilt_enabled = false
+
+[node name="RayCast3D" type="RayCast3D" parent="PathFollow3D" unique_id=435260447]
+unique_name_in_owner = true
+target_position = Vector3(0, -100, 0)
+
+[node name="RayCast3D2" type="RayCast3D" parent="PathFollow3D" unique_id=1870437731]
+unique_name_in_owner = true
+target_position = Vector3(0, 0, 0.5)
+
+[node name="Orb" type="Sprite3D" parent="PathFollow3D" unique_id=897315535]
+material_override = SubResource("StandardMaterial3D_jrr7q")
+cast_shadow = 0
+modulate = Color(1, 1, 0.4509804, 1)
+pixel_size = 0.0007
+billboard = 1
+transparent = false
+double_sided = false
+texture = ExtResource("1_uvu42")
+region_rect = Rect2(0, 0, 1500, 1500)
+
+[node name="Trail3D" type="Trail3D" parent="PathFollow3D/Orb" unique_id=655056262]
+custom_aabb = AABB(-0.5, -0.5, -0.5, 1, 1, 1)
+limit_mode = 1
+max_length = 10.0
+width = 0.5
+width_curve = SubResource("Curve_v4tlf")
+color = Color(1, 1, 0.4509804, 1)
+color_gradient = SubResource("Gradient_ltfhf")
+mesh_alignment = 0
