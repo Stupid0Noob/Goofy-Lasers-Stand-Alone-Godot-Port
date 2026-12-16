@@ -15,6 +15,9 @@ func _process(delta: float) -> void:
 			projectile_path.queue_free()
 
 		if projectile.progress_ratio == 1.0:
+			if projectile_path.get("metadata/bounce") == projectile_path.bounces:
+				projectile_path.queue_free()
+
 			if is_equal_approx(projectile_path.global_position.y, raycast.get_collision_point().y + 0.5):
 				projectile_path.set("metadata/is_on_ground", true)
 				projectile_path.set("metadata/bounce", projectile_path.get("metadata/bounce") + 1)
@@ -25,6 +28,3 @@ func _process(delta: float) -> void:
 				projectile_path.global_position.y = move_toward(projectile_path.global_position.y, raycast.get_collision_point().y + projectile_path.bounce_height, projectile_path.gravity * delta)
 			else:
 				projectile_path.global_position.y = move_toward(projectile_path.global_position.y, raycast.get_collision_point().y + 0.5, projectile_path.gravity * delta)
-
-			if projectile_path.get("metadata/bounce") == projectile_path.bounces:
-				projectile_path.queue_free()

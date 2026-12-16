@@ -27,3 +27,9 @@ func add_or_remove_weapon(slot: Node):
 	elif weapon and right_handle.get_child(0).name == weapon.name:
 		right_handle.get_child(0).queue_free()
 		player.animation_player.play_weapon.rpc("None")
+	elif weapon and right_handle.get_child(0).name != weapon.name:
+		var real_weapon: Node3D = load("res://Scenes/Weapons/" + weapon.name + ".tscn").instantiate()
+
+		right_handle.get_child(0).queue_free()
+		right_handle.add_child(real_weapon, true)
+		player.animation_player.play_weapon.rpc(real_weapon.type)

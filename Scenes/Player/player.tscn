@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://bjd165inc6jwu" path="res://Scripts/Player Controller/turn_handler.gd" id="7_f1ek2"]
 [ext_resource type="Script" uid="uid://cdcqkx4hk2rub" path="res://Scripts/Player Controller/State Machine/States/falling.gd" id="7_h4iuc"]
 [ext_resource type="Script" uid="uid://8627n1nxxen4" path="res://Scripts/Player Controller/inventory_handler.gd" id="7_ukyrk"]
+[ext_resource type="Script" uid="uid://crur6027s454o" path="res://Scripts/Weapons/weapons_handler.gd" id="8_dey5f"]
 [ext_resource type="Script" uid="uid://p68f3be2tdj" path="res://Scripts/Player Controller/camera_handler.gd" id="8_fd4e3"]
 [ext_resource type="Animation" uid="uid://437hoiexss6o" path="res://Assets/Animations/Running.res" id="8_tx1dd"]
 [ext_resource type="Animation" uid="uid://5vs5q51bl52g" path="res://Assets/Animations/Falling.res" id="8_ukyrk"]
@@ -267,8 +268,8 @@ advance_condition = &"Shoot"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xuaoq"]
 xfade_time = 0.1
+switch_mode = 2
 advance_mode = 2
-advance_condition = &"Idle"
 
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_2ijsl"]
 states/LightWeaponHolding/node = SubResource("AnimationNodeAnimation_fd4e3")
@@ -316,6 +317,7 @@ states/MediumVariant/position = Vector2(372, 224)
 transitions = ["Start", "LightVariant", SubResource("AnimationNodeStateMachineTransition_0gysh"), "LightVariant", "MediumVariant", SubResource("AnimationNodeStateMachineTransition_vfarp"), "MediumVariant", "HeavyVariant", SubResource("AnimationNodeStateMachineTransition_y6uwr"), "HeavyVariant", "MediumVariant", SubResource("AnimationNodeStateMachineTransition_83xs0"), "MediumVariant", "LightVariant", SubResource("AnimationNodeStateMachineTransition_ypfnu"), "LightVariant", "HeavyVariant", SubResource("AnimationNodeStateMachineTransition_bi64h"), "HeavyVariant", "LightVariant", SubResource("AnimationNodeStateMachineTransition_2ijsl")]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_pu2lt"]
+graph_offset = Vector2(-109.15845, 47.160812)
 nodes/output/position = Vector2(1024, 65.9)
 nodes/Movements/node = SubResource("AnimationNodeStateMachine_bi64h")
 nodes/Movements/position = Vector2(164.40001, 93.200005)
@@ -626,6 +628,9 @@ script = ExtResource("7_ukyrk")
 
 [node name="Slot4" type="Node" parent="Inventory" unique_id=1605648119]
 
+[node name="WeaponsHandler" type="Node" parent="." unique_id=732112630]
+script = ExtResource("8_dey5f")
+
 [node name="Root" type="CollisionShape3D" parent="." unique_id=1448810851]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0053100586, 1.8105164, 0)
 shape = SubResource("CapsuleShape3D_tx1dd")
@@ -686,7 +691,7 @@ bones/3/name = "braco_d_2"
 bones/3/parent = 2
 bones/3/rest = Transform3D(1, 2.2675552e-10, -4.642061e-08, -2.2675554e-10, 1, -3.176127e-10, 4.642061e-08, 3.176127e-10, 1, 1.3201173e-10, 1.8486115, -4.7592374e-07)
 bones/3/enabled = true
-bones/3/position = Vector3(-0.0070363423, 1.8454819, 0.0010606468)
+bones/3/position = Vector3(-7.7759076e-05, 1.8485712, 1.6317063e-05)
 bones/3/rotation = Quaternion(-0.34231117, 0.19468598, 0.550181, 0.7363568)
 bones/3/scale = Vector3(1.0000004, 1.0000007, 0.99999917)
 bones/3/skin_scale = Vector3(1, 1, 1)
@@ -702,7 +707,7 @@ bones/5/name = "braco_e_2"
 bones/5/parent = 4
 bones/5/rest = Transform3D(1, 1.02559725e-10, 1.1059461e-07, -1.0255975e-10, 1, 2.0125418e-10, -1.1059461e-07, -2.0125418e-10, 1, -7.5753803e-10, 1.8919753, 4.7581358e-07)
 bones/5/enabled = true
-bones/5/position = Vector3(-0.0070989896, 1.8949798, -0.0005788541)
+bones/5/position = Vector3(-8.3131876e-05, 1.8920122, 5.541904e-06)
 bones/5/rotation = Quaternion(-0.0077789407, -0.10644587, -0.31492642, 0.94309604)
 bones/5/scale = Vector3(1, 1, 1)
 bones/5/skin_scale = Vector3(1, 1, 1)
@@ -794,7 +799,6 @@ parameters/Movements/Running/TimeScale/scale = 7.0
 parameters/Weapons/conditions/Heavy = false
 parameters/Weapons/conditions/Light = true
 parameters/Weapons/conditions/Medium = false
-parameters/Weapons/LightVariant/conditions/Idle = true
 parameters/Weapons/LightVariant/conditions/Shoot = false
 parameters/Unholster/blend_amount = 0.0
 script = ExtResource("10_7dp3o")

@@ -1,4 +1,4 @@
-extends Node
+extends AnimationTree
 
 var weapon_animation_name: StringName = "None"
 
@@ -28,6 +28,23 @@ func play(animation_name: StringName):
 @rpc("call_local")
 func play_weapon(animation_name: StringName):
 	weapon_animation_name = animation_name
+
+@rpc("call_local")
+func play_shoot():
+	if weapon_animation_name == "Light":
+		set("parameters/Weapons/LightVariant/conditions/Shoot", true)
+		animation_finished.connect(end_shoot.rpc)
+	elif weapon_animation_name == "Medium":
+		set("parameters/Weapons/MediumVariant/conditions/Shoot", true)
+		animation_finished.connect(end_shoot.rpc)
+	elif weapon_animation_name == "Heavy":
+		set("parameters/Weapons/HeavyVariant/conditions/Shoot", true)
+		animation_finished.connect(end_shoot.rpc)
+
+@rpc("call_local")
+func end_shoot(animation_name: StringName):
+	if animation_name.find("Shoot"):
+		set("parameters/Weapons/" + weapon_animation_name + "Variant/conditions/Shoot", false)
 
 func _process(delta: float) -> void:
 	if weapon_animation_name == "Light":
