@@ -38,5 +38,7 @@ func kill_player(peer_id):
 
 	if player:
 		add_child(death_particles)
-		death_particles.global_transform = player.global_transform
+		death_particles.global_position = player.global_position
+		death_particles.rotation = player.player.global_rotation
+
 		player.queue_free()

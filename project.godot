@@ -14,6 +14,7 @@ config/name="Goofy Lasers"
 config/description="The goofiest lasers of all time, now going to the dot"
 config/version="6.7"
 run/main_scene="uid://j5ylltbkvldv"
+run/print_header=false
 config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/bg_color=Color(0, 0, 0, 1)
 boot_splash/show_image=false
@@ -26,10 +27,11 @@ Game="*uid://c8yodqwh8legi"
 
 [display]
 
-window/size/resizable=false
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=3
 window/size/borderless=true
-window/stretch/mode="viewport"
-window/stretch/aspect="expand"
+window/subwindows/embed_subwindows=false
 window/vsync/vsync_mode=0
 
 [input]

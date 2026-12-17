@@ -4,7 +4,6 @@
 [ext_resource type="Script" uid="uid://kx6xrn5ndksj" path="res://Scripts/server.gd" id="1_vnucn"]
 [ext_resource type="PackedScene" uid="uid://dr5473r1l78nu" path="res://Scenes/bounce_pads.tscn" id="3_c3mwy"]
 [ext_resource type="Script" uid="uid://c1maayf6uudmo" path="res://Scripts/Weapons/projectiles_handler.gd" id="4_c3mwy"]
-[ext_resource type="PackedScene" uid="uid://d124303jgbayn" path="res://Scenes/stairs.tscn" id="5_4g5cr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8pvmw"]
 sky_top_color = Color(0.047058824, 0.3529412, 0.7607843, 1)
@@ -123,5 +122,3 @@ unique_name_in_owner = true
 layout_mode = 2
 placeholder_text = "give ip plz"
 alignment = 1
-
-[node name="Stairs" parent="." unique_id=1744467464 instance=ExtResource("5_4g5cr")]

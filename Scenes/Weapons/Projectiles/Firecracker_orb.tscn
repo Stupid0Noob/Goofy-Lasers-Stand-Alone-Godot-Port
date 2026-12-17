@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://bdq0fsb8rt37d"]
 
-[ext_resource type="Script" uid="uid://cjgb7ghpigq46" path="res://Scripts/Weapons/Firecracker/config.gd" id="1_2jnry"]
+[ext_resource type="Script" uid="uid://cjgb7ghpigq46" path="res://Scripts/Weapons/Configs/firecracker.gd" id="1_2jnry"]
 [ext_resource type="Texture2D" uid="uid://8ppmr8k1s2mj" path="res://Assets/Textures/[CITYPNG.COM]Download White Circle PNG - 1500x1500.png" id="1_uvu42"]
 
 [sub_resource type="Curve3D" id="Curve3D_t7p2a"]
+resource_local_to_scene = true
 _data = {
-"points": PackedVector3Array(0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 15, 0, 0, 0, 0, 10, 0, 0, 0, 15, 0, 10, 0, 0, 0, 0, 0, 0, 30),
+"points": PackedVector3Array(0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 15, 0, 0, 0, 0, 10, 0, 0, 0, 15.001, 0, 10, 0, 0, 0, 0, 0, 0, 30),
 "tilts": PackedFloat32Array(0, 0, 0, 0)
 }
 point_count = 4
@@ -27,6 +28,7 @@ offsets = PackedFloat32Array(0, 0.5276485)
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [node name="Firecracker_Orb" type="Path3D" unique_id=285574725]
+top_level = true
 curve = SubResource("Curve3D_t7p2a")
 script = ExtResource("1_2jnry")
 damage = 4.5
@@ -39,18 +41,25 @@ bounce_height = 7.0
 metadata/bounce = 0
 metadata/is_on_ground = true
 
+[node name="1" type="RayCast3D" parent="." unique_id=435260447]
+transform = Transform3D(0.99999714, 0, 0, 0, 1, 0, 0, 0, 0.99999714, 0, 10, 15)
+target_position = Vector3(0, -100, 0)
+
+[node name="2" type="RayCast3D" parent="." unique_id=931910284]
+transform = Transform3D(0.99999714, 0, 0, 0, 1, 0, 0, 0, 0.99999714, 0, 10, 15)
+target_position = Vector3(0, -100, 0)
+
+[node name="3" type="RayCast3D" parent="." unique_id=644628647]
+transform = Transform3D(0.99999714, 0, 0, 0, 1, 0, 0, 0, 0.99999714, 0, 10, 30)
+target_position = Vector3(0, -100, 0)
+
 [node name="PathFollow3D" type="PathFollow3D" parent="." unique_id=96284141]
 transform = Transform3D(0.99999714, 0, 0, 0, 1, 0, 0, 0, 0.99999714, 0, 0, 0)
 rotation_mode = 0
 loop = false
 tilt_enabled = false
 
-[node name="RayCast3D" type="RayCast3D" parent="PathFollow3D" unique_id=435260447]
-unique_name_in_owner = true
-target_position = Vector3(0, -100, 0)
-
-[node name="RayCast3D2" type="RayCast3D" parent="PathFollow3D" unique_id=1870437731]
-unique_name_in_owner = true
+[node name="WallDetection" type="RayCast3D" parent="PathFollow3D" unique_id=1870437731]
 target_position = Vector3(0, 0, 0.5)
 
 [node name="Orb" type="Sprite3D" parent="PathFollow3D" unique_id=897315535]

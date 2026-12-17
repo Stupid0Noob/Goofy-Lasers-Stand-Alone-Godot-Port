@@ -1,4 +1,4 @@
-extends Path3D
+extends Node
 
 @export_group("Config")
 @export var damage := 0.0
@@ -8,3 +8,4 @@ extends Path3D
 @export var bounces := 0
 @export var gravity := 0.0
 @export var bounce_height := 0.0
+@export var type := ""

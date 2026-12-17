@@ -317,7 +317,6 @@ states/MediumVariant/position = Vector2(372, 224)
 transitions = ["Start", "LightVariant", SubResource("AnimationNodeStateMachineTransition_0gysh"), "LightVariant", "MediumVariant", SubResource("AnimationNodeStateMachineTransition_vfarp"), "MediumVariant", "HeavyVariant", SubResource("AnimationNodeStateMachineTransition_y6uwr"), "HeavyVariant", "MediumVariant", SubResource("AnimationNodeStateMachineTransition_83xs0"), "MediumVariant", "LightVariant", SubResource("AnimationNodeStateMachineTransition_ypfnu"), "LightVariant", "HeavyVariant", SubResource("AnimationNodeStateMachineTransition_bi64h"), "HeavyVariant", "LightVariant", SubResource("AnimationNodeStateMachineTransition_2ijsl")]
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_pu2lt"]
-graph_offset = Vector2(-109.15845, 47.160812)
 nodes/output/position = Vector2(1024, 65.9)
 nodes/Movements/node = SubResource("AnimationNodeStateMachine_bi64h")
 nodes/Movements/position = Vector2(164.40001, 93.200005)
@@ -691,7 +690,7 @@ bones/3/name = "braco_d_2"
 bones/3/parent = 2
 bones/3/rest = Transform3D(1, 2.2675552e-10, -4.642061e-08, -2.2675554e-10, 1, -3.176127e-10, 4.642061e-08, 3.176127e-10, 1, 1.3201173e-10, 1.8486115, -4.7592374e-07)
 bones/3/enabled = true
-bones/3/position = Vector3(-7.7759076e-05, 1.8485712, 1.6317063e-05)
+bones/3/position = Vector3(-0.0014786558, 1.8470435, 0.00051468605)
 bones/3/rotation = Quaternion(-0.34231117, 0.19468598, 0.550181, 0.7363568)
 bones/3/scale = Vector3(1.0000004, 1.0000007, 0.99999917)
 bones/3/skin_scale = Vector3(1, 1, 1)
@@ -707,7 +706,7 @@ bones/5/name = "braco_e_2"
 bones/5/parent = 4
 bones/5/rest = Transform3D(1, 1.02559725e-10, 1.1059461e-07, -1.0255975e-10, 1, 2.0125418e-10, -1.1059461e-07, -2.0125418e-10, 1, -7.5753803e-10, 1.8919753, 4.7581358e-07)
 bones/5/enabled = true
-bones/5/position = Vector3(-8.3131876e-05, 1.8920122, 5.541904e-06)
+bones/5/position = Vector3(-0.001553903, 1.8935008, -0.00040148429)
 bones/5/rotation = Quaternion(-0.0077789407, -0.10644587, -0.31492642, 0.94309604)
 bones/5/scale = Vector3(1, 1, 1)
 bones/5/skin_scale = Vector3(1, 1, 1)
