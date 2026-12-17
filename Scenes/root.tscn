@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c1scjs5x8303y" path="res://Scenes/Maps/lobby.tscn" id="1_8pvmw"]
 [ext_resource type="Script" uid="uid://kx6xrn5ndksj" path="res://Scripts/server.gd" id="1_vnucn"]
 [ext_resource type="PackedScene" uid="uid://dr5473r1l78nu" path="res://Scenes/bounce_pads.tscn" id="3_c3mwy"]
-[ext_resource type="Script" uid="uid://c1maayf6uudmo" path="res://Scripts/Weapons/projectiles_handler.gd" id="4_c3mwy"]
+[ext_resource type="PackedScene" uid="uid://be38dnxtupdfu" path="res://Scenes/projectiles.tscn" id="4_c3mwy"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8pvmw"]
 sky_top_color = Color(0.047058824, 0.3529412, 0.7607843, 1)
@@ -72,11 +72,10 @@ directional_shadow_fade_start = 1.0
 
 [node name="BouncePads" parent="." unique_id=858196518 instance=ExtResource("3_c3mwy")]
 
-[node name="Projectiles" type="Node" parent="." unique_id=2011208127]
-script = ExtResource("4_c3mwy")
+[node name="Projectiles" parent="." unique_id=363208838 instance=ExtResource("4_c3mwy")]
 
 [node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=980014611]
-_spawnable_scenes = PackedStringArray("uid://4hkrxtkoqaei")
+_spawnable_scenes = PackedStringArray("uid://4hkrxtkoqaei", "uid://bq78pgjf5vsjt")
 spawn_path = NodePath("..")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=524349768]

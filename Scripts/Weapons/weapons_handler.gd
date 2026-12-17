@@ -15,8 +15,7 @@ func _input(event: InputEvent) -> void:
 @rpc("call_local")
 func spawn_visual():
 	var weapon := handle.get_child(0)
-	var projectile_model := load("res://Scenes/Weapons/Projectiles/" + weapon.name + "_orb.tscn")
-	var projectile: Path3D = projectile_model.instantiate()
+	var projectile: Path3D = load("res://Scenes/Weapons/Projectiles/" + weapon.name + "_orb.tscn").instantiate()
 	projectile.global_position = handle.global_position
 	projectile.rotation = player.player.global_rotation
 
