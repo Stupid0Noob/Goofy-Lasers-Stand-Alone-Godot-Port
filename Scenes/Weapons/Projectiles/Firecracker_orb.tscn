@@ -27,6 +27,11 @@ interpolation_color_space = 2
 offsets = PackedFloat32Array(0, 0.5276485)
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_2jnry"]
+properties/0/path = NodePath(".:points")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+
 [node name="Firecracker_Orb" type="Path3D" unique_id=285574725]
 top_level = true
 curve = SubResource("Curve3D_t7p2a")
@@ -82,3 +87,6 @@ width_curve = SubResource("Curve_v4tlf")
 color = Color(1, 1, 0.4509804, 1)
 color_gradient = SubResource("Gradient_ltfhf")
 mesh_alignment = 0
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=1912626545]
+replication_config = SubResource("SceneReplicationConfig_2jnry")

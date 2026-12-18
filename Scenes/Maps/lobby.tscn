@@ -26,7 +26,7 @@ blend_shape_mode = 0
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ha3r"]
 transparency = 1
 albedo_color = Color(0.41960785, 0.8117647, 1, 0)
-roughness = 0.0
+metallic = 1.0
 emission = Color(0.6378432, 0.6378432, 0.63784313, 1)
 refraction_enabled = true
 

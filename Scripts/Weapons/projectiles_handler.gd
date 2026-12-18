@@ -6,12 +6,10 @@ func _process(delta: float) -> void:
 			var projectile: PathFollow3D = projectile_path.get_node("PathFollow3D")
 			var raycast: RayCast3D = projectile.get_node("WallDetection")
 
-			if projectile.progress_ratio == 0.0:
-				for point in projectile_path.get_children():
-					if point.get_class() == "RayCast3D":
-						if point.is_colliding():
-							var position_y: Vector3 = Vector3(projectile_path.curve.get_point_position(int(point.name)).x, projectile_path.to_local(point.get_collision_point()).y, projectile_path.curve.get_point_position(int(point.name)).z)
-							projectile_path.curve.set_point_position(int(point.name), position_y)
+			for point in projectile_path.points:
+				var index: int = projectile_path.points.find(point) + 1
+				var position_y: Vector3 = Vector3(projectile_path.curve.get_point_position(index).x, projectile_path.to_local(point).y, projectile_path.curve.get_point_position(index).z)
+				projectile_path.curve.set_point_position(index, position_y)
 
 			projectile.progress_ratio = move_toward(projectile.progress_ratio, 1.0, projectile_path.speed * delta)
 

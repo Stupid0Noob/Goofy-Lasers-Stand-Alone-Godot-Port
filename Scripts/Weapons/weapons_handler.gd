@@ -2,6 +2,7 @@ extends Node
 
 @onready var player: CharacterBody3D = get_parent()
 @onready var handle := player.get_node("RightHand").get_node("Handle")
+var projectile_path: Path3D
 
 func _ready() -> void:
 	set_multiplayer_authority(str(player.name).to_int())
@@ -20,5 +21,6 @@ func spawn_visual():
 	projectile.rotation = player.player.global_rotation
 
 	Game.Root.get_node("Projectiles").add_child(projectile)
+	projectile_path = projectile
 
 	player.animation_player.play_shoot.rpc()

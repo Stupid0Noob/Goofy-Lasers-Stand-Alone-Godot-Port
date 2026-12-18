@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://dnob54gbyaukp"]
 
-[ext_resource type="Script" uid="uid://cjgb7ghpigq46" path="res://Scripts/Weapons/Configs/firecracker.gd" id="1_6jkmp"]
 [ext_resource type="Texture2D" uid="uid://8ppmr8k1s2mj" path="res://Assets/Textures/[CITYPNG.COM]Download White Circle PNG - 1500x1500.png" id="2_ickyn"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mwpsh"]
@@ -128,8 +127,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ylsw3")
 
 [node name="Firecracker" type="Node3D" unique_id=243960132]
-script = ExtResource("1_6jkmp")
-type = "Light"
+metadata/Type = &"Light"
 
 [node name="WristBand" type="Node3D" parent="." unique_id=1664323707]
 transform = Transform3D(0.45, 0, 0, 0, 0.45, 0, 0, 0, 0.45, 0, 0, 0)
