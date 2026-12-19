@@ -11,6 +11,9 @@ _data = {
 }
 point_count = 4
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_fak4j"]
+radius = 0.35
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jrr7q"]
 transparency = 1
 shading_mode = 0
@@ -64,8 +67,9 @@ rotation_mode = 0
 loop = false
 tilt_enabled = false
 
-[node name="WallDetection" type="RayCast3D" parent="PathFollow3D" unique_id=1870437731]
-target_position = Vector3(0, 0, 0.5)
+[node name="WallDetection" type="ShapeCast3D" parent="PathFollow3D" unique_id=382619355]
+shape = SubResource("SphereShape3D_fak4j")
+target_position = Vector3(0, 0, 0)
 
 [node name="Orb" type="Sprite3D" parent="PathFollow3D" unique_id=897315535]
 material_override = SubResource("StandardMaterial3D_jrr7q")
@@ -79,7 +83,7 @@ texture = ExtResource("1_uvu42")
 region_rect = Rect2(0, 0, 1500, 1500)
 
 [node name="Trail3D" type="Trail3D" parent="PathFollow3D/Orb" unique_id=655056262]
-custom_aabb = AABB(-0.5, -0.5, -0.5, 1, 1, 1)
+custom_aabb = AABB(-0.5, -0.5, -0.5, 1, 6.8035, 3.5528848)
 limit_mode = 1
 max_length = 10.0
 width = 0.5
@@ -87,6 +91,9 @@ width_curve = SubResource("Curve_v4tlf")
 color = Color(1, 1, 0.4509804, 1)
 color_gradient = SubResource("Gradient_ltfhf")
 mesh_alignment = 0
+
+[node name="OmniLight3D" type="OmniLight3D" parent="PathFollow3D" unique_id=1048286585]
+light_color = Color(1, 1, 0.4509804, 1)
 
 [node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=1912626545]
 replication_config = SubResource("SceneReplicationConfig_2jnry")

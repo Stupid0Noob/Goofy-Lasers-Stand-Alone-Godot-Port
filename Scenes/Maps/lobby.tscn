@@ -3,6 +3,22 @@
 [ext_resource type="Texture2D" uid="uid://2bshstxujtam" path="res://Assets/Models/Maps/Lobby_0.png" id="1_tm1g2"]
 [ext_resource type="Texture2D" uid="uid://di7vlew6gft0x" path="res://Assets/Models/Maps/Lobby_1.png" id="2_a311e"]
 
+[sub_resource type="BoxMesh" id="BoxMesh_nxgca"]
+size = Vector3(7.138092, 6.117569, 0.9861145)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_st6ng"]
+transparency = 1
+albedo_color = Color(5.7867866, 2.051865, 0, 0.88235295)
+metallic_specular = 0.0
+roughness = 0.0
+emission = Color(18.892157, 0, 0, 1)
+emission_energy_multiplier = 16.0
+uv1_scale = Vector3(5, 5, 5)
+uv2_scale = Vector3(0, 0, 0)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nxgca"]
+size = Vector3(7.138092, 6.117569, 0.9861145)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ucmen"]
 transparency = 1
 
@@ -4834,6 +4850,20 @@ points = PackedVector3Array(0.4458692, 0.5, 0.20203602, 0.4458692, 0.3060885, 0.
 points = PackedVector3Array(0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5)
 
 [node name="Lobby" type="Node3D" unique_id=1403846718]
+
+[node name="BouncePads" type="Node3D" parent="." unique_id=1568893721]
+
+[node name="BouncePad" type="MeshInstance3D" parent="BouncePads" unique_id=924780658]
+transform = Transform3D(0.85, 0, 0, 0, -0.70710677, -0.6010408, 0, 0.70710677, -0.6010408, -0.36501542, 0.048626997, 80.156395)
+mesh = SubResource("BoxMesh_nxgca")
+surface_material_override/0 = SubResource("StandardMaterial3D_st6ng")
+metadata/force = 200.0
+
+[node name="Area3D" type="Area3D" parent="BouncePads/BouncePad" unique_id=66346823]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BouncePads/BouncePad/Area3D" unique_id=1863875784]
+transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_nxgca")
 
 [node name="Changelog" type="Node3D" parent="." unique_id=493292144]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.000499153, -1.4305116e-06, -72.0004)
